@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="skin.arctic.zephyr.2.resurrection.mod" name="Arctic: Zephyr 2 - Resurrection (avdvplus/p3i)" provider-name="jurialmunkey, pkscout, heppen, jamal2362" version="69.1.0.58">
+<addon id="skin.arctic.zephyr.2.resurrection.mod" name="Arctic: Zephyr 2 - Resurrection (avdvplus/p3i)" provider-name="jurialmunkey, pkscout, heppen, jamal2362" version="70.1.0.58">
     <requires>
+        <import addon="resource.images.mediaflags.signde" version="1.0.1"/>
         <import addon="xbmc.gui" version="5.17.0" />
         <import addon="script.skinshortcuts"/>
         <import addon="script.skinhelper" version="0.0.4" />
@@ -51,6 +52,7 @@
         <description lang="pl">Jest to modyfikacja skórki Arctic Zephyr 2 autorstwa heppen. Arctic Zephyr 2 jest minimalistyczną skórką stworzoną przez jurialmunkey i zmodowaną do pracy z Kodi 19 Matrix przez pkscout. Skórka została zaprojektowana jako prosta, aby użytkownik mógł skupić się na swojej zawartości multimedialnej.</description>
         <description lang="zh-CN">这是由 heppen 制作的 Arctic Zephyr 2 皮肤的轻量修改版。Arctic Zephyr 2 是一款由 jurialmunkey 创作的极简风格皮肤，经 pkscout 适配后可用于 Kodi 19 Matrix 版本。该皮肤采用简约设计，旨在让用户能专注于自身的媒体内容。</description>
         <news>
+            [I][COLOR FFFF9800]v70.1.0.58[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
             [I][COLOR FFFF9800]v69.1.0.58[/COLOR][/I][CR]- Updated to upstream v1.0.58.[CR][CR]
             [I][COLOR FFFF9800]v69.1.0.54[/COLOR][/I][CR]- Fixed missing PPI and VS10 button icons during playback.[CR][CR]
             [I][COLOR FFFF9800]v68.1.0.54[/COLOR][/I][CR]- Updated to upstream v1.0.54.[CR][CR]

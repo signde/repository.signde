@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="skin.aeon.nox.silvo.signde" version="69.10.0.4" name="Aeon Nox: SiLVO (avdvplus/p3i)" provider-name="SiLVO, jamal2362, signde">
+<addon id="skin.aeon.nox.silvo.signde" version="70.10.0.4" name="Aeon Nox: SiLVO (avdvplus/p3i)" provider-name="SiLVO, jamal2362, signde">
 	<requires>
+        <import addon="resource.images.mediaflags.signde" version="1.0.1"/>
 		<import addon="xbmc.gui" version="5.17.0" />
 		<import addon="script.skinshortcuts" version="2.0.1" />
 		<import addon="script.skinvariables" version="2.1.30" />
@@ -102,6 +103,7 @@
 			<screenshot>resources/screenshots/screenshot-12.jpg</screenshot>
 		</assets>
 		<news>
+			[I][COLOR FFFF9800]v70.10.0.4[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
 			[I][COLOR FFFF9800]v69.10.0.4[/COLOR][/I][CR]- Assigned the independent skin.aeon.nox.silvo.signde add-on ID to prevent conflicts with upstream releases[CR]- Delegated Player Process Info and playback codec badges to signde PPI[CR]- Added Profile 7 MEL/FEL media flags[CR]- Fixed background video display on the Home screen
 
 			[I][COLOR FFFF9800]v65.10.0.4[/COLOR][/I][CR]- Added an option to hide audio channel-layout artwork

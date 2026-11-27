@@ -20,6 +20,32 @@ See the [Kodi forum thread](https://forum.kodi.tv/showthread.php?tid=388348) for
 ## Changes
 
 - November 27th 2026
+    - signde Media Flags v1.0.1
+        - Added monochrome versions of the media flags and an Auro-3D library icon.
+        - Updated the colored resolution, audio and source icons.
+    - signde PPI v18.2.7.5
+        - Show the active Dolby Vision module and target maximum luminance when the build reports them.
+        - Show detected picture borders and L5 detection status.
+        - Recognize DTS:X on DTS-HD HRA and Auro-3D on DTS-HD MA in playback badges and PPI.
+        - Fixed the CMv2.9 to CMv4.0 indicator when CMv4.0 metadata is appended.
+    - Aeon Nox: SiLVO v70.10.0.4
+        - Show startup border detection progress on p3i T5 and recognize DTS:X HRA and Auro-3D, with updated DTS 96/24 flags.
+    - Arctic Fuse 2 v109.2.12.12
+        - Show startup border detection progress on p3i T5 and recognize DTS:X HRA and Auro-3D, with updated DTS 96/24 flags.
+    - Arctic Fuse 3 v74.3.5.11-omega
+        - Show startup border detection progress on p3i T5 and recognize DTS:X HRA and Auro-3D, with updated DTS 96/24 flags.
+    - Arctic Horizon 2 v65.0.8.30
+        - Show startup border detection progress on p3i T5 and recognize DTS:X HRA and Auro-3D, with updated DTS 96/24 flags.
+    - Arctic Zephyr 2 Resurrection v70.1.0.58
+        - Show startup border detection progress on p3i T5 and recognize DTS:X HRA and Auro-3D, with updated DTS 96/24 flags.
+    - Arctic Zephyr Martian v12.3.20.12
+        - Show startup border detection progress on p3i T5 and recognize DTS:X HRA and Auro-3D.
+    - Arctic Zephyr Reloaded v67.3.0.3
+        - Show startup border detection progress on p3i T5 and recognize DTS:X HRA and Auro-3D, with updated DTS 96/24 flags.
+    - Bingie v40.2.0.2
+        - Show startup border detection progress on p3i T5 and recognize DTS:X HRA and Auro-3D, with updated DTS 96/24 flags.
+    - Confluence v67.5.1.3
+        - Show startup border detection progress on p3i T5 and recognize DTS:X HRA and Auro-3D, with updated DTS 96/24 flags.
     - Arctic Fuse 3 v73.3.5.11-omega
         - Updated to upstream v3.5.11
     - Arctic Fuse 3 v73.3.5.11-piers

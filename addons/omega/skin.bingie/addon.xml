@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- BINGIE -->
-<addon id="skin.bingie" version="39.2.0.2" name="Bingie (avdvplus/p3i)" provider-name="matke, signde">
+<addon id="skin.bingie" version="40.2.0.2" name="Bingie (avdvplus/p3i)" provider-name="matke, signde">
 	<requires>
+        <import addon="resource.images.mediaflags.signde" version="1.0.1"/>
 		<import version="5.17.0" addon="xbmc.gui"/>
 		<import addon="script.bingie.helper" version="1.1.2"/>
 		<import addon="script.bingie.toolbox" version="1.0.0"/>
@@ -31,6 +32,7 @@
 		<forum></forum>
 		<source></source>
 		<news>
+			[I][COLOR FFFF9800]v40.2.0.2[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
 			[I][COLOR FFFF9800]v39.2.0.2[/COLOR][/I][CR]- Delegated Player Process Info and playback codec badges to signde PPI[CR]- Added Profile 7 MEL/FEL media flags[CR][CR]
 			[I][COLOR FFFF9800]v37.2.0.2[/COLOR][/I][CR]- Added back missing VS10 and PPI assets[CR][CR]
 			[I][COLOR FFFF9800]v36.2.0.2[/COLOR][/I][CR]- Fixed Dolby Vision L5 active-area offsets in Player Process Info[CR][CR]

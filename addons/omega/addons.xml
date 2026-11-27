@@ -200,7 +200,7 @@
             <path>resource.images.arctic.weather/resource.images.arctic.weather-1.0.4.zip</path>
         </extension>
     </addon>
-    <addon id="resource.images.mediaflags.signde" version="1.0.0" name="signde Media Flags" provider-name="signde">
+    <addon id="resource.images.mediaflags.signde" version="1.0.1" name="signde Media Flags" provider-name="signde">
         <requires>
             <import addon="kodi.resource" version="1.0.0" />
         </requires>
@@ -210,9 +210,9 @@
             <description lang="en_GB">Colored audio codec, video codec, source, HDR, resolution, aspect ratio, and channel-layout icons shared by signde skins.</description>
             <license>Creative Commons Attribution-NonCommercial-ShareAlike 4.0</license>
             <platform>all</platform>
-            <news>Initial release of shared custom colored media icons for reuse in skins.</news>
-            <size>1120311</size>
-            <path>resource.images.mediaflags.signde/resource.images.mediaflags.signde-1.0.0.zip</path>
+            <news>Added monochrome versions of the media flags and an Auro-3D library icon. Updated the colored resolution, audio and source icons.[CR][CR]Initial release of shared custom colored media icons for reuse in skins.</news>
+            <size>1666449</size>
+            <path>resource.images.mediaflags.signde/resource.images.mediaflags.signde-1.0.1.zip</path>
         </extension>
     </addon>
     <addon id="resource.images.studios.coloured" name="Studio Icons - Coloured - Modded" version="1.0.0029" provider-name="lynxstrike">
@@ -476,7 +476,7 @@ v1.0.0029 (14.11.2026)
             <path>script.module.tmdbhelper.sync.tvdb/script.module.tmdbhelper.sync.tvdb-1.0.3.zip</path>
         </extension>
     </addon>
-    <addon id="script.signde.tinyppi" name="signde PPI (avdvplus / p3i)" version="17.2.7.5" provider-name="jamal2362, signde">
+    <addon id="script.signde.tinyppi" name="signde PPI (avdvplus / p3i)" version="18.2.7.5" provider-name="jamal2362, signde">
         <requires>
             <import addon="xbmc.python" version="3.0.0" />
         </requires>
@@ -504,6 +504,11 @@ v1.0.0029 (14.11.2026)
                 <fanart>fanart.jpg</fanart>
             </assets>
             <news>
+            [B]18.2.7.5[/B][CR]
+            - Show the active Dolby Vision module and target maximum luminance when the build reports them.[CR]
+            - Show detected picture borders and L5 detection status.[CR]
+            - Recognize DTS:X on DTS-HD HRA and Auro-3D on DTS-HD MA in playback badges and PPI.[CR]
+            - Fixed the CMv2.9 to CMv4.0 indicator when CMv4.0 metadata is appended.[CR][CR]
             [B]17.2.7.5[/B][CR]
             - Codec badges now appear for videos with no audio track or an unrecognized audio format.[CR][CR]
             [B]16.2.7.5[/B][CR]
@@ -520,8 +525,8 @@ v1.0.0029 (14.11.2026)
             - Added CoreELEC 21 Player.Process integration
             - Forked TinyPPI as signde PPI under the script.signde.tinyppi ID for independent installation alongside the original add-on[CR]
         </news>
-            <size>1252957</size>
-            <path>script.signde.tinyppi/script.signde.tinyppi-17.2.7.5.zip</path>
+            <size>1256160</size>
+            <path>script.signde.tinyppi/script.signde.tinyppi-18.2.7.5.zip</path>
         </extension>
     </addon>
     <addon id="script.skinhelper" name="SkinHelper" version="0.0.4" provider-name="heppen">
@@ -617,8 +622,9 @@ v1.0.0029 (14.11.2026)
             <path>script.wikipedia/script.wikipedia-0.2.0.zip</path>
         </extension>
     </addon>
-    <addon id="skin.aeon.nox.silvo.signde" version="69.10.0.4" name="Aeon Nox: SiLVO (avdvplus/p3i)" provider-name="SiLVO, jamal2362, signde">
+    <addon id="skin.aeon.nox.silvo.signde" version="70.10.0.4" name="Aeon Nox: SiLVO (avdvplus/p3i)" provider-name="SiLVO, jamal2362, signde">
         <requires>
+            <import addon="resource.images.mediaflags.signde" version="1.0.1" />
             <import addon="xbmc.gui" version="5.17.0" />
             <import addon="script.skinshortcuts" version="2.0.1" />
             <import addon="script.skinvariables" version="2.1.30" />
@@ -720,6 +726,7 @@ v1.0.0029 (14.11.2026)
                 <screenshot>resources/screenshots/screenshot-12.jpg</screenshot>
             </assets>
             <news>
+			[I][COLOR FFFF9800]v70.10.0.4[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
 			[I][COLOR FFFF9800]v69.10.0.4[/COLOR][/I][CR]- Assigned the independent skin.aeon.nox.silvo.signde add-on ID to prevent conflicts with upstream releases[CR]- Delegated Player Process Info and playback codec badges to signde PPI[CR]- Added Profile 7 MEL/FEL media flags[CR]- Fixed background video display on the Home screen
 
 			[I][COLOR FFFF9800]v65.10.0.4[/COLOR][/I][CR]- Added an option to hide audio channel-layout artwork
@@ -732,11 +739,11 @@ v1.0.0029 (14.11.2026)
 
 			[I][COLOR FFFF9800]v61.10.0.4[/COLOR][/I][CR]- Minor PPI fixes
 		</news>
-            <size>85457916</size>
-            <path>skin.aeon.nox.silvo.signde/skin.aeon.nox.silvo.signde-69.10.0.4.zip</path>
+            <size>85458441</size>
+            <path>skin.aeon.nox.silvo.signde/skin.aeon.nox.silvo.signde-70.10.0.4.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.fuse.2" name="Arctic Fuse 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362" version="108.2.12.12">
+    <addon id="skin.arctic.fuse.2" name="Arctic Fuse 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362" version="109.2.12.12">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
             <import addon="script.skinvariables" version="2.1.28" />
@@ -746,7 +753,7 @@ v1.0.0029 (14.11.2026)
             <import addon="resource.images.studios.coloured" version="0.0.1" />
             <import addon="resource.font.robotocjksc" version="0.0.3" />
             <import addon="script.signde.tinyppi" version="10.2.7.3" />
-            <import addon="resource.images.mediaflags.signde" version="1.0.0" />
+            <import addon="resource.images.mediaflags.signde" version="1.0.1" />
         </requires>
         <extension debugging="false" defaultthemename="Textures.xbt" effectslowdown="1" point="xbmc.gui.skin">
             <res aspect="16:9" default="true" folder="1080i" width="1920" height="1080" />
@@ -766,6 +773,7 @@ v1.0.0029 (14.11.2026)
             <forum />
             <source />
             <news>
+            [I][COLOR FFFF9800]v109.2.12.12[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
             [I][COLOR FFFF9800]v108.2.12.12[/COLOR][/I][CR]- Moved colored media icons to the shared signde Media Flags addon.[CR][CR]
             [I][COLOR FFFF9800]v107.2.12.12[/COLOR][/I][CR]- Changed the Video OSD PPI/VS10 selector to open on Select/click or Up instead of automatically on focus[CR][CR]
             [I][COLOR FFFF9800]v106.2.12.12[/COLOR][/I][CR]- Fixed the Video OSD Player Process Info button[CR][CR]
@@ -780,11 +788,11 @@ v1.0.0029 (14.11.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>70306757</size>
-            <path>skin.arctic.fuse.2/skin.arctic.fuse.2-108.2.12.12.zip</path>
+            <size>70307084</size>
+            <path>skin.arctic.fuse.2/skin.arctic.fuse.2-109.2.12.12.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="73.3.5.11">
+    <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="74.3.5.11">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
             <import addon="script.skinvariables" version="2.3.12" />
@@ -795,7 +803,7 @@ v1.0.0029 (14.11.2026)
             <import addon="resource.images.studios.coloured" version="0.0.1" />
             <import addon="resource.font.robotocjksc" version="0.0.3" />
             <import addon="script.signde.tinyppi" version="10.2.7.3" />
-            <import addon="resource.images.mediaflags.signde" version="1.0.0" />
+            <import addon="resource.images.mediaflags.signde" version="1.0.1" />
         </requires>
         <extension debugging="false" defaultthemename="Textures.xbt" effectslowdown="1" point="xbmc.gui.skin">
             <res aspect="16:9" default="true" folder="1080i" width="1920" height="1080" />
@@ -823,6 +831,7 @@ v1.0.0029 (14.11.2026)
             <forum />
             <source />
             <news>
+            [I][COLOR FFFF9800]v74.3.5.11-omega[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
             [I][COLOR FFFF9800]v73.3.5.11-omega[/COLOR][/I][CR]- Updated to upstream v3.5.11.[CR][CR]
             [I][COLOR FFFF9800]v73.3.5.2-omega[/COLOR][/I][CR]- Updated to upstream v3.5.2.[CR][CR]
             [I][COLOR FFFF9800]v73.3.4.18-omega[/COLOR][/I][CR]- Updated to upstream v3.4.18.[CR][CR]
@@ -872,12 +881,13 @@ v1.0.0029 (14.11.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>27344567</size>
-            <path>skin.arctic.fuse.3/skin.arctic.fuse.3-73.3.5.11.zip</path>
+            <size>27344996</size>
+            <path>skin.arctic.fuse.3/skin.arctic.fuse.3-74.3.5.11.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.horizon.2" name="Arctic Horizon 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="64.0.8.30">
+    <addon id="skin.arctic.horizon.2" name="Arctic Horizon 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="65.0.8.30">
         <requires>
+            <import addon="resource.images.mediaflags.signde" version="1.0.1" />
             <import addon="xbmc.gui" version="5.17.0" />
             <import addon="script.skinshortcuts" version="0.4.0" />
             <import addon="script.skinvariables" version="1.0.0" />
@@ -899,6 +909,7 @@ v1.0.0029 (14.11.2026)
             <forum />
             <source />
             <news>
+            [I][COLOR FFFF9800]v65.0.8.30[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
             [I][COLOR FFFF9800]v64.0.8.30[/COLOR][/I][CR]- Delegated Player Process Info and playback codec badges to signde PPI[CR]- Added Profile 7 MEL/FEL media flags
 
             [I][COLOR FFFF9800]v62.0.8.30[/COLOR][/I][CR]- Improved Atmos and DTS:X media flag detection
@@ -909,12 +920,13 @@ v1.0.0029 (14.11.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>46623628</size>
-            <path>skin.arctic.horizon.2/skin.arctic.horizon.2-64.0.8.30.zip</path>
+            <size>46623999</size>
+            <path>skin.arctic.horizon.2/skin.arctic.horizon.2-65.0.8.30.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.zephyr.2.resurrection.mod" name="Arctic: Zephyr 2 - Resurrection (avdvplus/p3i)" provider-name="jurialmunkey, pkscout, heppen, jamal2362" version="69.1.0.58">
+    <addon id="skin.arctic.zephyr.2.resurrection.mod" name="Arctic: Zephyr 2 - Resurrection (avdvplus/p3i)" provider-name="jurialmunkey, pkscout, heppen, jamal2362" version="70.1.0.58">
         <requires>
+            <import addon="resource.images.mediaflags.signde" version="1.0.1" />
             <import addon="xbmc.gui" version="5.17.0" />
             <import addon="script.skinshortcuts" />
             <import addon="script.skinhelper" version="0.0.4" />
@@ -965,6 +977,7 @@ v1.0.0029 (14.11.2026)
             <description lang="pl">Jest to modyfikacja skórki Arctic Zephyr 2 autorstwa heppen. Arctic Zephyr 2 jest minimalistyczną skórką stworzoną przez jurialmunkey i zmodowaną do pracy z Kodi 19 Matrix przez pkscout. Skórka została zaprojektowana jako prosta, aby użytkownik mógł skupić się na swojej zawartości multimedialnej.</description>
             <description lang="zh-CN">这是由 heppen 制作的 Arctic Zephyr 2 皮肤的轻量修改版。Arctic Zephyr 2 是一款由 jurialmunkey 创作的极简风格皮肤，经 pkscout 适配后可用于 Kodi 19 Matrix 版本。该皮肤采用简约设计，旨在让用户能专注于自身的媒体内容。</description>
             <news>
+            [I][COLOR FFFF9800]v70.1.0.58[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
             [I][COLOR FFFF9800]v69.1.0.58[/COLOR][/I][CR]- Updated to upstream v1.0.58.[CR][CR]
             [I][COLOR FFFF9800]v69.1.0.54[/COLOR][/I][CR]- Fixed missing PPI and VS10 button icons during playback.[CR][CR]
             [I][COLOR FFFF9800]v68.1.0.54[/COLOR][/I][CR]- Updated to upstream v1.0.54.[CR][CR]
@@ -985,12 +998,13 @@ v1.0.0029 (14.11.2026)
 
             [I][COLOR FFFF9800]v61.1.0.51[/COLOR][/I][CR]- Restored p3i support on Kodi Omega[CR]- Minor PPI fixes
         </news>
-            <size>16838771</size>
-            <path>skin.arctic.zephyr.2.resurrection.mod/skin.arctic.zephyr.2.resurrection.mod-69.1.0.58.zip</path>
+            <size>16839144</size>
+            <path>skin.arctic.zephyr.2.resurrection.mod/skin.arctic.zephyr.2.resurrection.mod-70.1.0.58.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.zephyr.martian.signde" version="11.3.20.12" name="Arctic: Zephyr - Martian (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, martian89, jamal2362, signde">
+    <addon id="skin.arctic.zephyr.martian.signde" version="12.3.20.12" name="Arctic: Zephyr - Martian (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, martian89, jamal2362, signde">
         <requires>
+            <import addon="resource.images.mediaflags.signde" version="1.0.1" />
             <import addon="xbmc.gui" version="5.17.0" />
             <import addon="script.skinvariables" version="2.1.33" />
             <import addon="script.skinshortcuts" version="2.0.3" />
@@ -1022,6 +1036,10 @@ v1.0.0029 (14.11.2026)
                 <screenshot>resources/screenshot-10.jpg</screenshot>
             </assets>
             <news>
+[B]12.3.20.12[/B]
+- Show picture border detection progress when playback starts on p3i T5.
+- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks.
+
 [B]11.3.20.12[/B]
 - Updated to upstream Martian v3.20.12
 
@@ -1368,11 +1386,11 @@ v1.0.0029 (14.11.2026)
             <description lang="en_US">Arctic: Zephyr - Martian is based on the original Arctic: Zephyr skin, created by jurialmunkey and it's extension by beatmasterRS. Arctic focuses on being simple, clean and minimalistic with a light spin.</description>
             <description lang="fr">Arctic: Zephyr - Martian est basé sur le skin original Arctic: Zephyr, créé par jurialmunkey et son extension par beatmasterRS. Arctic se focalise sur le fait d'être simple, claire et minimaliste.</description>
             <description lang="zh_CN">Arctic: Zephyr - Martian 是基于 jurialmunkey 所创 Arctic 皮肤的第三个版本，以及 beatmasterRS 对该皮肤的扩展版本。Arctic 系列皮肤主打简洁、干净且简约的风格，并略带独特设计巧思。</description>
-            <size>51318011</size>
-            <path>skin.arctic.zephyr.martian.signde/skin.arctic.zephyr.martian.signde-11.3.20.12.zip</path>
+            <size>51318289</size>
+            <path>skin.arctic.zephyr.martian.signde/skin.arctic.zephyr.martian.signde-12.3.20.12.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.zephyr.mod" version="66.3.0.3" name="Arctic: Zephyr - Reloaded (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, jamal2362">
+    <addon id="skin.arctic.zephyr.mod" version="67.3.0.3" name="Arctic: Zephyr - Reloaded (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, jamal2362">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
             <import addon="script.skinshortcuts" version="0.4.0" />
@@ -1383,7 +1401,7 @@ v1.0.0029 (14.11.2026)
             <import addon="script.embuary.helper" version="1.2.14" />
             <import addon="plugin.video.themoviedb.helper" version="6.16.0" />
             <import addon="script.signde.tinyppi" version="10.2.7.3" />
-            <import addon="resource.images.mediaflags.signde" version="1.0.0" />
+            <import addon="resource.images.mediaflags.signde" version="1.0.1" />
         </requires>
         <extension point="xbmc.gui.skin" defaultthemename="Textures.xbt" debugging="false" effectslowdown="1">
             <res width="1920" height="1080" aspect="16:9" default="true" folder="1080i" />
@@ -1408,6 +1426,7 @@ v1.0.0029 (14.11.2026)
                 <screenshot>resources/screenshot-10.jpg</screenshot>
             </assets>
             <news>
+            [I][COLOR FFFF9800]v67.3.0.3[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
             [I][COLOR FFFF9800]v66.3.0.3[/COLOR][/I][CR]- Added signde media icons when colored icons are enabled.[CR][CR]
             [I][COLOR FFFF9800]v65.3.0.3[/COLOR][/I][CR]- Delegated Player Process Info and playback codec badges to signde PPI[CR]- Added Profile 7 MEL/FEL media flags[CR][CR]
             [I][COLOR FFFF9800]v63.3.0.3[/COLOR][/I][CR]- Fixed Dolby Vision L5 active-area offsets in Player Process Info[CR][CR]
@@ -1434,12 +1453,13 @@ v1.0.0029 (14.11.2026)
             <description lang="en_AU">Arctic: Zephyr - Reloaded is based on original Arctic: Zephyr skin, created by jurialmunkey. Arctic focuses on being simple, clean and minimalistic with a light spin.</description>
             <description lang="en_US">Arctic: Zephyr - Reloaded is based on original Arctic: Zephyr skin, created by jurialmunkey. Arctic focuses on being simple, clean and minimalistic with a light spin.</description>
             <description lang="fr">Arctic: Zephyr - Reloaded est basé sur le skin original Arctic: Zephyr, créé par jurialmunkey. Arctic se focalise sur le fait d'être simple, claire et minimaliste.</description>
-            <size>61154486</size>
-            <path>skin.arctic.zephyr.mod/skin.arctic.zephyr.mod-66.3.0.3.zip</path>
+            <size>61154915</size>
+            <path>skin.arctic.zephyr.mod/skin.arctic.zephyr.mod-67.3.0.3.zip</path>
         </extension>
     </addon>
-    <addon id="skin.bingie" version="39.2.0.2" name="Bingie (avdvplus/p3i)" provider-name="matke, signde">
+    <addon id="skin.bingie" version="40.2.0.2" name="Bingie (avdvplus/p3i)" provider-name="matke, signde">
         <requires>
+            <import addon="resource.images.mediaflags.signde" version="1.0.1" />
             <import version="5.17.0" addon="xbmc.gui" />
             <import addon="script.bingie.helper" version="1.1.2" />
             <import addon="script.bingie.toolbox" version="1.0.0" />
@@ -1469,6 +1489,7 @@ v1.0.0029 (14.11.2026)
             <forum />
             <source />
             <news>
+			[I][COLOR FFFF9800]v40.2.0.2[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
 			[I][COLOR FFFF9800]v39.2.0.2[/COLOR][/I][CR]- Delegated Player Process Info and playback codec badges to signde PPI[CR]- Added Profile 7 MEL/FEL media flags[CR][CR]
 			[I][COLOR FFFF9800]v37.2.0.2[/COLOR][/I][CR]- Added back missing VS10 and PPI assets[CR][CR]
 			[I][COLOR FFFF9800]v36.2.0.2[/COLOR][/I][CR]- Fixed Dolby Vision L5 active-area offsets in Player Process Info[CR][CR]
@@ -1479,11 +1500,11 @@ v1.0.0029 (14.11.2026)
                 <icon>resources/icon.png</icon>
                 <fanart>resources/fanart.jpg</fanart>
             </assets>
-            <size>27021506</size>
-            <path>skin.bingie/skin.bingie-39.2.0.2.zip</path>
+            <size>27021881</size>
+            <path>skin.bingie/skin.bingie-40.2.0.2.zip</path>
         </extension>
     </addon>
-    <addon id="skin.confluence.signde" version="66.5.1.3" name="Confluence (avdvplus/p3i)" provider-name="Jezz_X, Team Kodi, jamal2362">
+    <addon id="skin.confluence.signde" version="67.5.1.3" name="Confluence (avdvplus/p3i)" provider-name="Jezz_X, Team Kodi, jamal2362">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
             <import addon="script.signde.tinyppi" version="10.2.7.3" />
@@ -1510,6 +1531,7 @@ v1.0.0029 (14.11.2026)
                 <screenshot>resources/screenshot-09.jpg</screenshot>
             </assets>
             <news>
+			[I][COLOR FFFF9800]v67.5.1.3[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
 			[I][COLOR FFFF9800]v66.5.1.3[/COLOR][/I][CR]- Assigned the independent skin.confluence.signde add-on ID to prevent conflicts with upstream releases[CR]- Delegated Player Process Info and playback codec badges to signde PPI[CR]- Added Profile 7 MEL/FEL media flags
 
 			[I][COLOR FFFF9800]v63.5.1.3[/COLOR][/I][CR]- Improved Atmos and DTS:X detection in library and playback information
@@ -1637,8 +1659,8 @@ v1.0.0029 (14.11.2026)
             <description lang="vi_VN">Confluence là giao diện mặc định cho Kodi 9.11 and các phiên bản trở về trước. Đây là sự kết hợp các khái niệm đến từ các giao diện khác nhau nhằm hướng người dùng đến sự đơn giản và dễ sử dụng.</description>
             <description lang="zh_CN">Confluence 集合了许多流行皮肤的创意，力求把这些优点融合到一个皮肤中，使得首次[CR]使用 Kodi 的用户能更容易上手。</description>
             <description lang="zh_TW">Confluence 是從 Kodi 9.11 開始預設的面板。它結合了許多受歡迎面板的概念，且試圖包含並整合它們的優點，使第一次使用 Kodi 的使用者可以簡單地上手。</description>
-            <size>12385951</size>
-            <path>skin.confluence.signde/skin.confluence.signde-66.5.1.3.zip</path>
+            <size>12386328</size>
+            <path>skin.confluence.signde/skin.confluence.signde-67.5.1.3.zip</path>
         </extension>
     </addon>
 </addons>

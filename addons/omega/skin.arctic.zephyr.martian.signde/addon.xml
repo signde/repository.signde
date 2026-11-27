@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="skin.arctic.zephyr.martian.signde" version="11.3.20.12" name="Arctic: Zephyr - Martian (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, martian89, jamal2362, signde">
+<addon id="skin.arctic.zephyr.martian.signde" version="12.3.20.12" name="Arctic: Zephyr - Martian (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, martian89, jamal2362, signde">
     <requires>
+        <import addon="resource.images.mediaflags.signde" version="1.0.1"/>
         <import addon="xbmc.gui" version="5.17.0"/>
         <import addon="script.skinvariables" version="2.1.33" />
         <import addon="script.skinshortcuts" version="2.0.3"/>
@@ -32,6 +33,10 @@
             <screenshot>resources/screenshot-10.jpg</screenshot>
         </assets>
         <news>
+[B]12.3.20.12[/B]
+- Show picture border detection progress when playback starts on p3i T5.
+- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks.
+
 [B]11.3.20.12[/B]
 - Updated to upstream Martian v3.20.12
 
