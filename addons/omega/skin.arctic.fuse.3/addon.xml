@@ -1,14 +1,13 @@
-<addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="73.3.5.2">
+<addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="73.3.5.11">
     <requires>
         <import addon="xbmc.gui" version="5.17.0" />
-        <import addon="script.skinvariables" version="2.3.2" />
+
+        <import addon="script.skinvariables" version="2.3.12" />
         <import addon="script.texturemaker" version="0.2.9" />
-        <import addon="plugin.video.themoviedb.helper" version="6.22.0" />
+        <import addon="plugin.video.themoviedb.helper" version="6.22.2" />
         <import addon="resource.images.weathericons.white" version="0.0.1" />
-        <import addon="resource.images.arctic.splash" version="1.1.0" />
-        <import addon="resource.images.arctic.weather" version="1.0.4" />
+        <import addon="resource.images.arctic.splash" version="1.1.4" />
         <import addon="resource.images.studios.coloured" version="0.0.1" />
-        <import addon="resource.images.arctic.backgrounds.surrealist" version="1.0.0" />
         <import addon="resource.font.robotocjksc" version="0.0.3" />
         <import addon="script.signde.tinyppi" version="10.2.7.3" />
         <import addon="resource.images.mediaflags.signde" version="1.0.0" />
@@ -39,6 +38,7 @@
         <forum />
         <source />
         <news>
+            [I][COLOR FFFF9800]v73.3.5.11-omega[/COLOR][/I][CR]- Updated to upstream v3.5.11.[CR][CR]
             [I][COLOR FFFF9800]v73.3.5.2-omega[/COLOR][/I][CR]- Updated to upstream v3.5.2.[CR][CR]
             [I][COLOR FFFF9800]v73.3.4.18-omega[/COLOR][/I][CR]- Updated to upstream v3.4.18.[CR][CR]
             [I][COLOR FFFF9800]v73.3.4.15-omega[/COLOR][/I][CR]- Fixed missing boxes around infoline details.[CR][CR]

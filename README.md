@@ -19,6 +19,20 @@ See the [Kodi forum thread](https://forum.kodi.tv/showthread.php?tid=388348) for
 
 ## Changes
 
+- November 27th 2026
+    - Arctic Fuse 3 v73.3.5.11-omega
+        - Updated to upstream v3.5.11
+    - Arctic Fuse 3 v73.3.5.11-piers
+        - Updated to upstream v3.5.11
+    - Arctic Zephyr Martian v11.3.20.12
+        - Updated to upstream Martian v3.20.12
+    - TMDb Helper v6.22.6
+        - Updated to upstream v6.22.6
+    - Skin Variables v2.3.12
+        - Updated to upstream v2.3.12
+    - Arctic Splash v1.1.4
+        - Updated the weather artwork used by Arctic Fuse 3
+
 - November 16th 2026
     - Arctic Fuse 3 v73.3.5.2-omega
         - Updated to upstream v3.5.2

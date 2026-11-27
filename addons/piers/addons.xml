@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
-    <addon id="plugin.video.themoviedb.helper" version="6.22.1" name="TMDb Helper" provider-name="jurialmunkey">
+    <addon id="plugin.video.themoviedb.helper" version="6.22.6" name="TMDb Helper" provider-name="jurialmunkey">
         <requires>
             <import addon="xbmc.python" version="3.0.1" />
             <import addon="script.module.requests" version="2.9.1" />
@@ -44,8 +44,8 @@
                 <screenshot>resources/screenshot-01.jpg</screenshot>
                 <screenshot>resources/screenshot-02.jpg</screenshot>
             </assets>
-            <size>9687938</size>
-            <path>plugin.video.themoviedb.helper/plugin.video.themoviedb.helper-6.22.1.zip</path>
+            <size>9691648</size>
+            <path>plugin.video.themoviedb.helper/plugin.video.themoviedb.helper-6.22.6.zip</path>
         </extension>
     </addon>
     <addon id="repository.signde" name="signde repository" version="1.3" provider-name="signde">
@@ -110,7 +110,7 @@
             <path>resource.images.arctic.backgrounds.surrealist/resource.images.arctic.backgrounds.surrealist-1.0.2.zip</path>
         </extension>
     </addon>
-    <addon id="resource.images.arctic.splash" name="Arctic Splash" version="1.1.0" provider-name="jurialmunkey">
+    <addon id="resource.images.arctic.splash" name="Arctic Splash" version="1.1.4" provider-name="jurialmunkey">
         <requires>
             <import addon="kodi.resource" version="1.0.0" />
         </requires>
@@ -119,8 +119,8 @@
             <summary lang="en_GB">Three seasonal splash scenes for Arctic</summary>
             <description lang="en_GB">Fuji, Japanese countryside and Tokyo street artwork with four seasons, hourly lighting, weather effects and native skin animation recipes. Shared lossless transparency masks and mixed WebP compression keep the complete resource below 100 MB. Requires a skin implementing the version 2 diffuse-mask contract.</description>
             <platform>all</platform>
-            <size>70299475</size>
-            <path>resource.images.arctic.splash/resource.images.arctic.splash-1.1.0.zip</path>
+            <size>78051927</size>
+            <path>resource.images.arctic.splash/resource.images.arctic.splash-1.1.4.zip</path>
         </extension>
     </addon>
     <addon id="resource.images.arctic.weather" name="Arctic Weather" version="1.0.4" provider-name="jurialmunkey">
@@ -315,7 +315,7 @@ v1.0.0029 (14.11.2026)
             <path>script.module.tmdbhelper.sync.tvdb/script.module.tmdbhelper.sync.tvdb-1.0.3.zip</path>
         </extension>
     </addon>
-    <addon id="script.skinvariables" version="2.3.2" name="Skin Variables" provider-name="jurialmunkey">
+    <addon id="script.skinvariables" version="2.3.12" name="Skin Variables" provider-name="jurialmunkey">
         <requires>
             <import addon="xbmc.python" version="3.0.0" />
             <import addon="script.module.jurialmunkey" version="0.2.28" />
@@ -343,8 +343,8 @@ v1.0.0029 (14.11.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>358405</size>
-            <path>script.skinvariables/script.skinvariables-2.3.2.zip</path>
+            <size>385557</size>
+            <path>script.skinvariables/script.skinvariables-2.3.12.zip</path>
         </extension>
     </addon>
     <addon id="script.texturemaker" version="0.2.11" name="Texture Maker" provider-name="jurialmunkey">
@@ -370,17 +370,15 @@ v1.0.0029 (14.11.2026)
             <path>script.texturemaker/script.texturemaker-0.2.11.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (signde)" provider-name="jurialmunkey, signde" version="73.3.5.2">
+    <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (signde)" provider-name="jurialmunkey, signde" version="73.3.5.11">
         <requires>
             <import addon="xbmc.gui" version="5.18.0" />
-            <import addon="script.skinvariables" version="2.3.2" />
+            <import addon="script.skinvariables" version="2.3.12" />
             <import addon="script.texturemaker" version="0.2.9" />
-            <import addon="plugin.video.themoviedb.helper" version="6.22.1" />
+            <import addon="plugin.video.themoviedb.helper" version="6.22.2" />
             <import addon="resource.images.weathericons.white" version="0.0.1" />
-            <import addon="resource.images.arctic.splash" version="1.1.0" />
-            <import addon="resource.images.arctic.weather" version="1.0.4" />
+            <import addon="resource.images.arctic.splash" version="1.1.4" />
             <import addon="resource.images.studios.coloured" version="0.0.1" />
-            <import addon="resource.images.arctic.backgrounds.surrealist" version="1.0.2" />
             <import addon="resource.font.robotocjksc" version="0.0.3" />
             <import addon="resource.images.mediaflags.signde" version="1.0.0" />
         </requires>
@@ -410,6 +408,7 @@ v1.0.0029 (14.11.2026)
             <forum />
             <source />
             <news>
+            [I][COLOR FFFF9800]v73.3.5.11-piers[/COLOR][/I][CR]- Updated to upstream v3.5.11.[CR][CR]
             [I][COLOR FFFF9800]v73.3.5.2-piers[/COLOR][/I][CR]- Updated to upstream v3.5.2.[CR][CR]
             [I][COLOR FFFF9800]v73.3.4.18-piers[/COLOR][/I][CR]- Updated to upstream v3.4.18.[CR][CR]
             [I][COLOR FFFF9800]v73.3.4.15-piers[/COLOR][/I][CR]- Updated to upstream v3.4.15.[CR]- Improved Dolby Vision MEL/FEL icons in library views.[CR][CR]
@@ -423,8 +422,8 @@ v1.0.0029 (14.11.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>59906967</size>
-            <path>skin.arctic.fuse.3/skin.arctic.fuse.3-73.3.5.2.zip</path>
+            <size>32030598</size>
+            <path>skin.arctic.fuse.3/skin.arctic.fuse.3-73.3.5.11.zip</path>
         </extension>
     </addon>
 </addons>

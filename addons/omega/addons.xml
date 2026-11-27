@@ -27,7 +27,7 @@
             <path>plugin.program.autocompletion/plugin.program.autocompletion-2.1.3.zip</path>
         </extension>
     </addon>
-    <addon id="plugin.video.themoviedb.helper" version="6.22.1" name="TMDb Helper" provider-name="jurialmunkey">
+    <addon id="plugin.video.themoviedb.helper" version="6.22.6" name="TMDb Helper" provider-name="jurialmunkey">
         <requires>
             <import addon="xbmc.python" version="3.0.1" />
             <import addon="script.module.requests" version="2.9.1" />
@@ -71,8 +71,8 @@
                 <screenshot>resources/screenshot-01.jpg</screenshot>
                 <screenshot>resources/screenshot-02.jpg</screenshot>
             </assets>
-            <size>9687938</size>
-            <path>plugin.video.themoviedb.helper/plugin.video.themoviedb.helper-6.22.1.zip</path>
+            <size>9691648</size>
+            <path>plugin.video.themoviedb.helper/plugin.video.themoviedb.helper-6.22.6.zip</path>
         </extension>
     </addon>
     <addon id="plugin.video.tmdb.bingie.helper" version="2.1.0.3" name="TMDb Bingie Helper" provider-name="jurialmunkey,matke">
@@ -174,7 +174,7 @@
             <path>resource.images.arctic.backgrounds.surrealist/resource.images.arctic.backgrounds.surrealist-1.0.2.zip</path>
         </extension>
     </addon>
-    <addon id="resource.images.arctic.splash" name="Arctic Splash" version="1.1.0" provider-name="jurialmunkey">
+    <addon id="resource.images.arctic.splash" name="Arctic Splash" version="1.1.4" provider-name="jurialmunkey">
         <requires>
             <import addon="kodi.resource" version="1.0.0" />
         </requires>
@@ -183,8 +183,8 @@
             <summary lang="en_GB">Three seasonal splash scenes for Arctic</summary>
             <description lang="en_GB">Fuji, Japanese countryside and Tokyo street artwork with four seasons, hourly lighting, weather effects and native skin animation recipes. Shared lossless transparency masks and mixed WebP compression keep the complete resource below 100 MB. Requires a skin implementing the version 2 diffuse-mask contract.</description>
             <platform>all</platform>
-            <size>70299475</size>
-            <path>resource.images.arctic.splash/resource.images.arctic.splash-1.1.0.zip</path>
+            <size>78051927</size>
+            <path>resource.images.arctic.splash/resource.images.arctic.splash-1.1.4.zip</path>
         </extension>
     </addon>
     <addon id="resource.images.arctic.weather" name="Arctic Weather" version="1.0.4" provider-name="jurialmunkey">
@@ -541,7 +541,7 @@ v1.0.0029 (14.11.2026)
             <path>script.skinhelper/script.skinhelper-0.0.4.zip</path>
         </extension>
     </addon>
-    <addon id="script.skinvariables" version="2.3.2" name="Skin Variables" provider-name="jurialmunkey">
+    <addon id="script.skinvariables" version="2.3.12" name="Skin Variables" provider-name="jurialmunkey">
         <requires>
             <import addon="xbmc.python" version="3.0.0" />
             <import addon="script.module.jurialmunkey" version="0.2.28" />
@@ -569,8 +569,8 @@ v1.0.0029 (14.11.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>358405</size>
-            <path>script.skinvariables/script.skinvariables-2.3.2.zip</path>
+            <size>385557</size>
+            <path>script.skinvariables/script.skinvariables-2.3.12.zip</path>
         </extension>
     </addon>
     <addon id="script.texturemaker" version="0.2.11" name="Texture Maker" provider-name="jurialmunkey">
@@ -784,17 +784,15 @@ v1.0.0029 (14.11.2026)
             <path>skin.arctic.fuse.2/skin.arctic.fuse.2-108.2.12.12.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="73.3.5.2">
+    <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="73.3.5.11">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
-            <import addon="script.skinvariables" version="2.3.2" />
+            <import addon="script.skinvariables" version="2.3.12" />
             <import addon="script.texturemaker" version="0.2.9" />
-            <import addon="plugin.video.themoviedb.helper" version="6.22.0" />
+            <import addon="plugin.video.themoviedb.helper" version="6.22.2" />
             <import addon="resource.images.weathericons.white" version="0.0.1" />
-            <import addon="resource.images.arctic.splash" version="1.1.0" />
-            <import addon="resource.images.arctic.weather" version="1.0.4" />
+            <import addon="resource.images.arctic.splash" version="1.1.4" />
             <import addon="resource.images.studios.coloured" version="0.0.1" />
-            <import addon="resource.images.arctic.backgrounds.surrealist" version="1.0.0" />
             <import addon="resource.font.robotocjksc" version="0.0.3" />
             <import addon="script.signde.tinyppi" version="10.2.7.3" />
             <import addon="resource.images.mediaflags.signde" version="1.0.0" />
@@ -825,6 +823,7 @@ v1.0.0029 (14.11.2026)
             <forum />
             <source />
             <news>
+            [I][COLOR FFFF9800]v73.3.5.11-omega[/COLOR][/I][CR]- Updated to upstream v3.5.11.[CR][CR]
             [I][COLOR FFFF9800]v73.3.5.2-omega[/COLOR][/I][CR]- Updated to upstream v3.5.2.[CR][CR]
             [I][COLOR FFFF9800]v73.3.4.18-omega[/COLOR][/I][CR]- Updated to upstream v3.4.18.[CR][CR]
             [I][COLOR FFFF9800]v73.3.4.15-omega[/COLOR][/I][CR]- Fixed missing boxes around infoline details.[CR][CR]
@@ -873,8 +872,8 @@ v1.0.0029 (14.11.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>56764348</size>
-            <path>skin.arctic.fuse.3/skin.arctic.fuse.3-73.3.5.2.zip</path>
+            <size>27344567</size>
+            <path>skin.arctic.fuse.3/skin.arctic.fuse.3-73.3.5.11.zip</path>
         </extension>
     </addon>
     <addon id="skin.arctic.horizon.2" name="Arctic Horizon 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="64.0.8.30">
@@ -990,7 +989,7 @@ v1.0.0029 (14.11.2026)
             <path>skin.arctic.zephyr.2.resurrection.mod/skin.arctic.zephyr.2.resurrection.mod-69.1.0.58.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.zephyr.martian.signde" version="11.3.20.11" name="Arctic: Zephyr - Martian (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, martian89, jamal2362, signde">
+    <addon id="skin.arctic.zephyr.martian.signde" version="11.3.20.12" name="Arctic: Zephyr - Martian (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, martian89, jamal2362, signde">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
             <import addon="script.skinvariables" version="2.1.33" />
@@ -1023,6 +1022,17 @@ v1.0.0029 (14.11.2026)
                 <screenshot>resources/screenshot-10.jpg</screenshot>
             </assets>
             <news>
+[B]11.3.20.12[/B]
+- Updated to upstream Martian v3.20.12
+
+[B]3.20.12[/B]
+- Added missing TV show rating to flix views
+- Changed image aspectratio in square list views to scale
+- Clear video info fanart when online fanart gets disabled
+- Videos menu item is now always visible in the default menu
+- Fixed layout of smart playlist editor and rules dialog
+- Fixed missing duration label for videos and files
+
 [B]11.3.20.11[/B]
 - Updated to upstream Martian v3.20.11
 
@@ -1358,8 +1368,8 @@ v1.0.0029 (14.11.2026)
             <description lang="en_US">Arctic: Zephyr - Martian is based on the original Arctic: Zephyr skin, created by jurialmunkey and it's extension by beatmasterRS. Arctic focuses on being simple, clean and minimalistic with a light spin.</description>
             <description lang="fr">Arctic: Zephyr - Martian est basé sur le skin original Arctic: Zephyr, créé par jurialmunkey et son extension par beatmasterRS. Arctic se focalise sur le fait d'être simple, claire et minimaliste.</description>
             <description lang="zh_CN">Arctic: Zephyr - Martian 是基于 jurialmunkey 所创 Arctic 皮肤的第三个版本，以及 beatmasterRS 对该皮肤的扩展版本。Arctic 系列皮肤主打简洁、干净且简约的风格，并略带独特设计巧思。</description>
-            <size>51547869</size>
-            <path>skin.arctic.zephyr.martian.signde/skin.arctic.zephyr.martian.signde-11.3.20.11.zip</path>
+            <size>51318011</size>
+            <path>skin.arctic.zephyr.martian.signde/skin.arctic.zephyr.martian.signde-11.3.20.12.zip</path>
         </extension>
     </addon>
     <addon id="skin.arctic.zephyr.mod" version="66.3.0.3" name="Arctic: Zephyr - Reloaded (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, jamal2362">
