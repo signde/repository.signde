@@ -1,4 +1,4 @@
-<addon id="skin.arctic.fuse.2" name="Arctic Fuse 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362" version="109.2.12.12">
+<addon id="skin.arctic.fuse.2" name="Arctic Fuse 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362" version="110.2.12.12">
     <requires>
         <import addon="xbmc.gui" version="5.17.0" />
         <import addon="script.skinvariables" version="2.1.28" />
@@ -28,6 +28,7 @@
         <forum />
         <source />
         <news>
+            [I][COLOR FFFF9800]v110.2.12.12[/COLOR][/I][CR]- Added a monochrome option for media flags.[CR][CR]
             [I][COLOR FFFF9800]v109.2.12.12[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
             [I][COLOR FFFF9800]v108.2.12.12[/COLOR][/I][CR]- Moved colored media icons to the shared signde Media Flags addon.[CR][CR]
             [I][COLOR FFFF9800]v107.2.12.12[/COLOR][/I][CR]- Changed the Video OSD PPI/VS10 selector to open on Select/click or Up instead of automatically on focus[CR][CR]

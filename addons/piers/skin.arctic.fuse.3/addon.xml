@@ -1,15 +1,15 @@
-<addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (signde)" provider-name="jurialmunkey, signde" version="73.3.5.11">
+<addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (signde)" provider-name="jurialmunkey, signde" version="73.3.6.2">
     <requires>
         <import addon="xbmc.gui" version="5.18.0" />
 
-        <import addon="script.skinvariables" version="2.3.12" />
+        <import addon="script.skinvariables" version="2.3.15" />
         <import addon="script.texturemaker" version="0.2.9" />
         <import addon="plugin.video.themoviedb.helper" version="6.22.2" />
         <import addon="resource.images.weathericons.white" version="0.0.1" />
         <import addon="resource.images.arctic.splash" version="1.1.4" />
         <import addon="resource.images.studios.coloured" version="0.0.1" />
-        <import addon="resource.font.robotocjksc" version="0.0.3" />
-        <import addon="resource.images.mediaflags.signde" version="1.0.0" />
+        <import addon="resource.font.inter.unicode" version="0.0.2" />
+        <import addon="resource.images.mediaflags.signde" version="1.0.1" />
     </requires>
     <extension debugging="false" defaultthemename="Textures.xbt" effectslowdown="1" point="xbmc.gui.skin">
         <res aspect="16:9" default="true" folder="1080i" width="1920" height="1080" />
@@ -37,6 +37,7 @@
         <forum />
         <source />
         <news>
+            [I][COLOR FFFF9800]v73.3.6.2-piers[/COLOR][/I][CR]- Updated to upstream v3.6.2.[CR]- Added a monochrome option for media flags.[CR][CR]
             [I][COLOR FFFF9800]v73.3.5.11-piers[/COLOR][/I][CR]- Updated to upstream v3.5.11.[CR][CR]
             [I][COLOR FFFF9800]v73.3.5.2-piers[/COLOR][/I][CR]- Updated to upstream v3.5.2.[CR][CR]
             [I][COLOR FFFF9800]v73.3.4.18-piers[/COLOR][/I][CR]- Updated to upstream v3.4.18.[CR][CR]

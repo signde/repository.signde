@@ -117,3 +117,6 @@
 [submodule "addons/resource.images.arctic.backgrounds.surrealist"]
 	path = addons/resource.images.arctic.backgrounds.surrealist
 	url = https://github.com/jurialmunkey/resource.images.arctic.backgrounds.surrealist.git
+[submodule "addons/resource.font.inter.unicode"]
+	path = addons/resource.font.inter.unicode
+	url = https://github.com/jurialmunkey/resource.font.inter.unicode.git

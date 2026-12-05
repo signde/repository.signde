@@ -19,6 +19,22 @@ See the [Kodi forum thread](https://forum.kodi.tv/showthread.php?tid=388348) for
 
 ## Changes
 
+- December 5th 2026
+    - signde Media Flags v1.0.2
+        - Updated the AAC icons.
+    - Arctic Fuse 2 v110.2.12.12
+        - Added a monochrome option for media flags.
+    - Arctic Fuse 3 v74.3.6.2-omega
+        - Updated to upstream v3.6.2
+        - Added a monochrome option for media flags.
+    - Arctic Fuse 3 v73.3.6.2-piers
+        - Updated to upstream v3.6.2
+        - Added a monochrome option for media flags.
+    - Skin Variables v2.3.15
+        - Updated the preview used by the AF3 info line editor
+    - Inter Unicode v0.0.2
+        - Added the fonts used by Arctic Fuse 3
+
 - November 27th 2026
     - signde Media Flags v1.0.1
         - Added monochrome versions of the media flags and an Auro-3D library icon.
