@@ -565,10 +565,10 @@ v1.0.0029 (14.11.2026)
             <path>script.skinhelper/script.skinhelper-0.0.4.zip</path>
         </extension>
     </addon>
-    <addon id="script.skinvariables" version="2.3.15" name="Skin Variables" provider-name="jurialmunkey">
+    <addon id="script.skinvariables" version="2.3.16" name="Skin Variables" provider-name="jurialmunkey">
         <requires>
             <import addon="xbmc.python" version="3.0.0" />
-            <import addon="script.module.jurialmunkey" version="0.2.28" />
+            <import addon="script.module.jurialmunkey" version="0.2.39" />
             <import addon="script.module.infotagger" version="0.0.5" />
         </requires>
         <extension point="xbmc.python.script" library="script.py" />
@@ -589,12 +589,21 @@ v1.0.0029 (14.11.2026)
             <disclaimer lang="fr_FR">Pour les skinners</disclaimer>
             <disclaimer lang="sv_SE">För de som bygger skal</disclaimer>
             <license>GPL-3.0-or-later</license>
+            <news>- Add get_first_position plugin list to find the absolute position of the first filtered container item
+- Add get_dummy_item plugin list for previewing video infolabels and stream details
+- Add plugin and core context menu items to multisearch results
+- Add slider ruler routes to draw and label player delay offsets
+- Add range_start and range_end properties to divisor stats items
+- Add run_script param to run a skin script after a helper completes
+- Publish selected category label as a skin settings window property
+- Fix crash at script exit from ListItems kept after their window closes
+- Free the multisearch window on close so each visit reuses the same window id</news>
             <assets>
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>388962</size>
-            <path>script.skinvariables/script.skinvariables-2.3.15.zip</path>
+            <size>390992</size>
+            <path>script.skinvariables/script.skinvariables-2.3.16.zip</path>
         </extension>
     </addon>
     <addon id="script.texturemaker" version="0.2.11" name="Texture Maker" provider-name="jurialmunkey">
@@ -812,10 +821,10 @@ v1.0.0029 (14.11.2026)
             <path>skin.arctic.fuse.2/skin.arctic.fuse.2-110.2.12.12.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="74.3.6.2">
+    <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="75.3.7.0">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
-            <import addon="script.skinvariables" version="2.3.15" />
+            <import addon="script.skinvariables" version="2.3.16" />
             <import addon="script.texturemaker" version="0.2.9" />
             <import addon="plugin.video.themoviedb.helper" version="6.22.2" />
             <import addon="resource.images.weathericons.white" version="0.0.1" />
@@ -851,6 +860,7 @@ v1.0.0029 (14.11.2026)
             <forum />
             <source />
             <news>
+            [I][COLOR FFFF9800]v75.3.7.0-omega[/COLOR][/I][CR]- Updated to upstream v3.7.0.[CR]- Restored optional scrolling for long plots. To turn it on, enable both “Use scrolling plot textboxes” and “Scroll textboxes” under Skin Settings → Interface → Text.[CR][CR]
             [I][COLOR FFFF9800]v74.3.6.2-omega[/COLOR][/I][CR]- Updated to upstream v3.6.2.[CR]- Added a monochrome option for media flags.[CR][CR]
             [I][COLOR FFFF9800]v74.3.5.11-omega[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
             [I][COLOR FFFF9800]v73.3.5.11-omega[/COLOR][/I][CR]- Updated to upstream v3.5.11.[CR][CR]
@@ -902,8 +912,8 @@ v1.0.0029 (14.11.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>26106707</size>
-            <path>skin.arctic.fuse.3/skin.arctic.fuse.3-74.3.6.2.zip</path>
+            <size>26112658</size>
+            <path>skin.arctic.fuse.3/skin.arctic.fuse.3-75.3.7.0.zip</path>
         </extension>
     </addon>
     <addon id="skin.arctic.horizon.2" name="Arctic Horizon 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="65.0.8.30">

@@ -1,8 +1,8 @@
-<addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="74.3.6.2">
+<addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="75.3.7.0">
     <requires>
         <import addon="xbmc.gui" version="5.17.0" />
 
-        <import addon="script.skinvariables" version="2.3.15" />
+        <import addon="script.skinvariables" version="2.3.16" />
         <import addon="script.texturemaker" version="0.2.9" />
         <import addon="plugin.video.themoviedb.helper" version="6.22.2" />
         <import addon="resource.images.weathericons.white" version="0.0.1" />
@@ -38,6 +38,7 @@
         <forum />
         <source />
         <news>
+            [I][COLOR FFFF9800]v75.3.7.0-omega[/COLOR][/I][CR]- Updated to upstream v3.7.0.[CR]- Restored optional scrolling for long plots. To turn it on, enable both “Use scrolling plot textboxes” and “Scroll textboxes” under Skin Settings → Interface → Text.[CR][CR]
             [I][COLOR FFFF9800]v74.3.6.2-omega[/COLOR][/I][CR]- Updated to upstream v3.6.2.[CR]- Added a monochrome option for media flags.[CR][CR]
             [I][COLOR FFFF9800]v74.3.5.11-omega[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
             [I][COLOR FFFF9800]v73.3.5.11-omega[/COLOR][/I][CR]- Updated to upstream v3.5.11.[CR][CR]

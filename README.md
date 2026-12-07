@@ -19,6 +19,15 @@ See the [Kodi forum thread](https://forum.kodi.tv/showthread.php?tid=388348) for
 
 ## Changes
 
+- December 7th 2026
+    - Arctic Fuse 3 v75.3.7.0-omega
+        - Updated to upstream v3.7.0.
+        - Restored optional scrolling for long plots. To turn it on, enable both **Use scrolling plot textboxes** and **Scroll textboxes** under **Skin Settings → Interface → Text**.
+    - Arctic Fuse 3 v73.3.7.0-piers
+        - Updated to upstream v3.7.0.
+    - Skin Variables v2.3.16
+        - Added support for focusing the current audio or subtitle track in AF3’s playback menu.
+
 - December 5th 2026
     - signde Media Flags v1.0.2
         - Updated the AAC icons.
