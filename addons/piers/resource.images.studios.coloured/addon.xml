@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="resource.images.studios.coloured" name="Studio Icons - Coloured - Modded" version="1.0.0029" provider-name="lynxstrike">
+<addon id="resource.images.studios.coloured" name="Studio Icons - Coloured - Modded" version="1.0.0030" provider-name="lynxstrike">
 	<extension point="kodi.resource.images" compile="false" type="studios" />
 	<requires>
 		<import addon="kodi.resource" version="1.0.0"/>
@@ -13,8 +13,8 @@
 			<fanart>fanart.jpg</fanart>
 		</assets>
 		<news>>
-v1.0.0029 (14.11.2026)
-- Logos requested by @kittmaster
+v1.0.0030 (11.12.2026)
+- Logos requested by @GBUK83
 		</news>
 	</extension>
 </addon>

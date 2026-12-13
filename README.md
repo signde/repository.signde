@@ -19,6 +19,23 @@ See the [Kodi forum thread](https://forum.kodi.tv/showthread.php?tid=388348) for
 
 ## Changes
 
+- December 12th 2026
+    - Arctic Zephyr Reloaded v68.3.0.3
+        - Fixed incorrect US movie rating icons for ratings such as `RatedG`, `RatedPG` and `RatedNR`.
+    - Arctic Fuse 3 v75.3.7.5-omega
+        - Updated to upstream v3.7.5.
+        - Replaced the separate Boxes and two-row settings with AF3’s built-in Infoline editor under **Skin Settings → Details**.
+    - Arctic Fuse 3 v73.3.7.5-piers
+        - Updated to upstream v3.7.5.
+    - Arctic Fuse 3 (Omega and Piers)
+        - Moved the media icon settings to **Skin Settings → Details → Information**. Existing preferences carry over.
+        - **Use signde media icons** shows codec icons in the library footer instead of above the plot. With the Flag style selected, the playback Infoline and its preview now use the same icon pack.
+        - Fixed missing codecs in the Infoline preview and during playback when footer icons are enabled.
+    - Skin Variables v2.3.21
+        - Updated support for AF3’s settings menus.
+    - Colored Studio Icons v1.0.0030
+        - Added logos for Angel, Dark Age Cinema, Gaga Corporation and S4C.
+
 - December 7th 2026
     - Arctic Fuse 3 v75.3.7.0-omega
         - Updated to upstream v3.7.0.

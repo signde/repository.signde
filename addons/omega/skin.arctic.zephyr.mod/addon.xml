@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="skin.arctic.zephyr.mod" version="67.3.0.3" name="Arctic: Zephyr - Reloaded (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, jamal2362">
+<addon id="skin.arctic.zephyr.mod" version="68.3.0.3" name="Arctic: Zephyr - Reloaded (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, jamal2362">
     <requires>
         <import addon="xbmc.gui" version="5.17.0"/>
         <import addon="script.skinshortcuts" version="0.4.0"/>
@@ -35,6 +35,7 @@
             <screenshot>resources/screenshot-10.jpg</screenshot>
         </assets>
         <news>
+            [I][COLOR FFFF9800]v68.3.0.3[/COLOR][/I][CR]- Fixed incorrect US movie rating icons when the rating is stored without a space after “Rated”.[CR][CR]
             [I][COLOR FFFF9800]v67.3.0.3[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
             [I][COLOR FFFF9800]v66.3.0.3[/COLOR][/I][CR]- Added signde media icons when colored icons are enabled.[CR][CR]
             [I][COLOR FFFF9800]v65.3.0.3[/COLOR][/I][CR]- Delegated Player Process Info and playback codec badges to signde PPI[CR]- Added Profile 7 MEL/FEL media flags[CR][CR]

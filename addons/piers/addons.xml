@@ -170,7 +170,7 @@
             <path>resource.images.mediaflags.signde/resource.images.mediaflags.signde-1.0.2.zip</path>
         </extension>
     </addon>
-    <addon id="resource.images.studios.coloured" name="Studio Icons - Coloured - Modded" version="1.0.0029" provider-name="lynxstrike">
+    <addon id="resource.images.studios.coloured" name="Studio Icons - Coloured - Modded" version="1.0.0030" provider-name="lynxstrike">
         <extension point="kodi.resource.images" compile="false" type="studios" />
         <requires>
             <import addon="kodi.resource" version="1.0.0" />
@@ -184,11 +184,11 @@
                 <fanart>fanart.jpg</fanart>
             </assets>
             <news>&gt;
-v1.0.0029 (14.11.2026)
-- Logos requested by @kittmaster
+v1.0.0030 (11.12.2026)
+- Logos requested by @GBUK83
 		</news>
-            <size>67079093</size>
-            <path>resource.images.studios.coloured/resource.images.studios.coloured-1.0.0029.zip</path>
+            <size>67122573</size>
+            <path>resource.images.studios.coloured/resource.images.studios.coloured-1.0.0030.zip</path>
         </extension>
     </addon>
     <addon id="script.module.infotagger" name="InfoTagger" provider-name="jurialmunkey" version="0.1.0">
@@ -334,7 +334,7 @@ v1.0.0029 (14.11.2026)
             <path>script.module.tmdbhelper.sync.tvdb/script.module.tmdbhelper.sync.tvdb-1.0.3.zip</path>
         </extension>
     </addon>
-    <addon id="script.skinvariables" version="2.3.16" name="Skin Variables" provider-name="jurialmunkey">
+    <addon id="script.skinvariables" version="2.3.21" name="Skin Variables" provider-name="jurialmunkey">
         <requires>
             <import addon="xbmc.python" version="3.0.0" />
             <import addon="script.module.jurialmunkey" version="0.2.39" />
@@ -371,8 +371,8 @@ v1.0.0029 (14.11.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>390992</size>
-            <path>script.skinvariables/script.skinvariables-2.3.16.zip</path>
+            <size>379468</size>
+            <path>script.skinvariables/script.skinvariables-2.3.21.zip</path>
         </extension>
     </addon>
     <addon id="script.texturemaker" version="0.2.11" name="Texture Maker" provider-name="jurialmunkey">
@@ -398,10 +398,10 @@ v1.0.0029 (14.11.2026)
             <path>script.texturemaker/script.texturemaker-0.2.11.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (signde)" provider-name="jurialmunkey, signde" version="73.3.7.0">
+    <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (signde)" provider-name="jurialmunkey, signde" version="73.3.7.5">
         <requires>
             <import addon="xbmc.gui" version="5.18.0" />
-            <import addon="script.skinvariables" version="2.3.16" />
+            <import addon="script.skinvariables" version="2.3.21" />
             <import addon="script.texturemaker" version="0.2.9" />
             <import addon="plugin.video.themoviedb.helper" version="6.22.2" />
             <import addon="resource.images.weathericons.white" version="0.0.1" />
@@ -436,6 +436,7 @@ v1.0.0029 (14.11.2026)
             <forum />
             <source />
             <news>
+            [I][COLOR FFFF9800]v73.3.7.5-piers[/COLOR][/I][CR]- Updated to upstream v3.7.5.[CR]- Moved the media icon settings to Skin Settings → Details → Information. “Use signde media icons” now applies to the library footer, playback Infoline and preview when using the Flag style.[CR][CR]
             [I][COLOR FFFF9800]v73.3.7.0-piers[/COLOR][/I][CR]- Updated to upstream v3.7.0.[CR][CR]
             [I][COLOR FFFF9800]v73.3.6.2-piers[/COLOR][/I][CR]- Updated to upstream v3.6.2.[CR]- Added a monochrome option for media flags.[CR][CR]
             [I][COLOR FFFF9800]v73.3.5.11-piers[/COLOR][/I][CR]- Updated to upstream v3.5.11.[CR][CR]
@@ -452,8 +453,8 @@ v1.0.0029 (14.11.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>31242362</size>
-            <path>skin.arctic.fuse.3/skin.arctic.fuse.3-73.3.7.0.zip</path>
+            <size>24910392</size>
+            <path>skin.arctic.fuse.3/skin.arctic.fuse.3-73.3.7.5.zip</path>
         </extension>
     </addon>
 </addons>
