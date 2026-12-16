@@ -27,13 +27,13 @@
             <path>plugin.program.autocompletion/plugin.program.autocompletion-2.1.3.zip</path>
         </extension>
     </addon>
-    <addon id="plugin.video.themoviedb.helper" version="6.22.6" name="TMDb Helper" provider-name="jurialmunkey">
+    <addon id="plugin.video.themoviedb.helper" version="6.22.9" name="TMDb Helper" provider-name="jurialmunkey">
         <requires>
             <import addon="xbmc.python" version="3.0.1" />
             <import addon="script.module.requests" version="2.9.1" />
             <import addon="script.module.pil" version="1.1.7" />
             <import addon="script.module.addon.signals" version="0.0.6" />
-            <import addon="script.module.jurialmunkey" version="0.2.39" />
+            <import addon="script.module.jurialmunkey" version="0.2.40" />
             <import addon="script.module.infotagger" version="0.1.0" />
             <import addon="script.module.qrcode" version="6.1.0" />
         </requires>
@@ -71,8 +71,12 @@
                 <screenshot>resources/screenshot-01.jpg</screenshot>
                 <screenshot>resources/screenshot-02.jpg</screenshot>
             </assets>
-            <size>9691648</size>
-            <path>plugin.video.themoviedb.helper/plugin.video.themoviedb.helper-6.22.6.zip</path>
+            <news>- Extrafanart cycles through its slots without repeats; new setting to choose which slots are used
+- fanart.tv image URLs are requoted without importing requests
+- Ratings cache retries entries with missing provider values, and rolls back if a save fails
+- Monitor polling pauses while Kine has the GUI suspended</news>
+            <size>9713125</size>
+            <path>plugin.video.themoviedb.helper/plugin.video.themoviedb.helper-6.22.9.zip</path>
         </extension>
     </addon>
     <addon id="plugin.video.tmdb.bingie.helper" version="2.1.0.3" name="TMDb Bingie Helper" provider-name="jurialmunkey,matke">
@@ -193,17 +197,17 @@
             <path>resource.images.arctic.backgrounds.surrealist/resource.images.arctic.backgrounds.surrealist-1.0.2.zip</path>
         </extension>
     </addon>
-    <addon id="resource.images.arctic.splash" name="Arctic Splash" version="1.1.4" provider-name="jurialmunkey">
+    <addon id="resource.images.arctic.splash" name="Arctic Splash" version="1.2.0" provider-name="jurialmunkey">
         <requires>
             <import addon="kodi.resource" version="1.0.0" />
         </requires>
         <extension point="kodi.resource.images" compile="false" type="skinbackgrounds" />
         <extension point="xbmc.addon.metadata">
             <summary lang="en_GB">Three seasonal splash scenes for Arctic</summary>
-            <description lang="en_GB">Fuji, Japanese countryside and Tokyo street artwork with four seasons, hourly lighting, weather effects and native skin animation recipes. Shared lossless transparency masks and mixed WebP compression keep the complete resource below 100 MB. Requires a skin implementing the version 2 diffuse-mask contract.</description>
+            <description lang="en_GB">Fuji, Japanese countryside and Tokyo street artwork with four seasons, hourly lighting, weather effects and native skin animation recipes. Embedded alpha, cropped water bands, sky strips and mixed WebP compression keep the complete resource below 100 MB and each static layer to one GPU texture. Requires a skin implementing the version 2 contract with layer bounds (resource 1.2.0).</description>
             <platform>all</platform>
-            <size>78051927</size>
-            <path>resource.images.arctic.splash/resource.images.arctic.splash-1.1.4.zip</path>
+            <size>88976887</size>
+            <path>resource.images.arctic.splash/resource.images.arctic.splash-1.2.0.zip</path>
         </extension>
     </addon>
     <addon id="resource.images.arctic.weather" name="Arctic Weather" version="1.0.4" provider-name="jurialmunkey">
@@ -371,7 +375,7 @@ v1.0.0030 (11.12.2026)
             <path>script.module.infotagger/script.module.infotagger-0.1.0.zip</path>
         </extension>
     </addon>
-    <addon id="script.module.jurialmunkey" name="jurialmunkey common" provider-name="jurialmunkey" version="0.2.39">
+    <addon id="script.module.jurialmunkey" name="jurialmunkey common" provider-name="jurialmunkey" version="0.2.40">
         <requires>
             <import addon="xbmc.python" version="3.0.1" />
             <import addon="script.module.requests" version="2.9.1" />
@@ -379,15 +383,18 @@ v1.0.0030 (11.12.2026)
         </requires>
         <extension point="xbmc.python.module" library="resources/modules" />
         <extension point="xbmc.addon.metadata">
+            <summary lang="en_GB">Common code for jurialmunkey add-ons</summary>
             <description lang="en_GB">Common code required by TMDbHelper and other related jurialmunkey add-ons</description>
-            <description lang="zh_CN">TMDb 助手及其他相关 jurialmunkey 插件所需的通用代码</description>
             <license>GPL-3.0-or-later</license>
+            <news>- Give each thread its own SimpleCache connection and close it explicitly
+- Isolate cache state and repair empty databases
+- Fix parameter parsing when values contain more than one '='</news>
             <website>https://github.com/jurialmunkey/script.module.jurialmunkey</website>
             <assets>
                 <icon>icon.png</icon>
             </assets>
-            <size>56248</size>
-            <path>script.module.jurialmunkey/script.module.jurialmunkey-0.2.39.zip</path>
+            <size>68860</size>
+            <path>script.module.jurialmunkey/script.module.jurialmunkey-0.2.40.zip</path>
         </extension>
     </addon>
     <addon id="script.module.tmdbhelper.sync.gemini" version="1.0.3" name="TMDbHelper - Gemini" provider-name="jurialmunkey">
@@ -565,7 +572,7 @@ v1.0.0030 (11.12.2026)
             <path>script.skinhelper/script.skinhelper-0.0.4.zip</path>
         </extension>
     </addon>
-    <addon id="script.skinvariables" version="2.3.21" name="Skin Variables" provider-name="jurialmunkey">
+    <addon id="script.skinvariables" version="2.3.23" name="Skin Variables" provider-name="jurialmunkey">
         <requires>
             <import addon="xbmc.python" version="3.0.0" />
             <import addon="script.module.jurialmunkey" version="0.2.39" />
@@ -602,8 +609,8 @@ v1.0.0030 (11.12.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>379468</size>
-            <path>script.skinvariables/script.skinvariables-2.3.21.zip</path>
+            <size>390871</size>
+            <path>script.skinvariables/script.skinvariables-2.3.23.zip</path>
         </extension>
     </addon>
     <addon id="script.texturemaker" version="0.2.11" name="Texture Maker" provider-name="jurialmunkey">
@@ -821,14 +828,14 @@ v1.0.0030 (11.12.2026)
             <path>skin.arctic.fuse.2/skin.arctic.fuse.2-110.2.12.12.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="75.3.7.5">
+    <addon id="skin.arctic.fuse.3.signde" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="76.3.8.2">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
-            <import addon="script.skinvariables" version="2.3.21" />
+            <import addon="script.skinvariables" version="2.3.23" />
             <import addon="script.texturemaker" version="0.2.9" />
             <import addon="plugin.video.themoviedb.helper" version="6.22.2" />
             <import addon="resource.images.weathericons.white" version="0.0.1" />
-            <import addon="resource.images.arctic.splash" version="1.1.4" />
+            <import addon="resource.images.arctic.splash" version="1.2.0" />
             <import addon="resource.images.studios.coloured" version="0.0.1" />
             <import addon="resource.font.inter.unicode" version="0.0.2" />
             <import addon="script.signde.tinyppi" version="10.2.7.3" />
@@ -850,16 +857,19 @@ v1.0.0030 (11.12.2026)
             <summary lang="de">Ein minimalistisches, zeilenbasiertes Skin</summary>
             <summary lang="zh">简约行式布局皮肤</summary>
             <summary lang="ar">سكن مخفف بقوائم افقية</summary>
+            <summary lang="pl">Minimalistyczny skin oparty na widżetach</summary>
             <description lang="en">Arctic Fuse 3 is a minimal row based skin with customisable widgets</description>
             <description lang="es">Arctic Fuse 3 es una skin minimalista de diseño horizontal con widgets personalizables</description>
             <description lang="de">Arctic Fuse 3 ist ein minimalistisches, zeilenbasiertes Skin mit anpassbaren Widgets</description>
             <description lang="zh">Arctic Fuse 3 是一款采用简约行式布局的 Kodi 皮肤，支持小组件自定义功能</description>
             <description lang="ar">Arctic Fuse 3 سكن مخفف بقوائم افقية وبامكانية تخصيص الاختصارات</description>
+            <description lang="pl">Arctic Fuse 3 to minimalistyczny skin z poziomym układem i konfigurowalnymi widżetami.</description>
             <platform>all</platform>
             <license>Creative Commons Attribution Non-Commercial Share-Alike 4.0</license>
-            <forum />
-            <source />
+            <forum>https://forum.kodi.tv/showthread.php?tid=388348</forum>
+            <source>https://github.com/signde/skin.arctic.fuse.3/tree/omega</source>
             <news>
+            [I][COLOR FFFF9800]v76.3.8.2-omega[/COLOR][/I][CR]- Updated to upstream v3.8.2.[CR]- Find Use signde media icons under Skin Settings → Details → Infoline.[CR]- The signde fork now installs separately from the original Arctic Fuse 3. To keep your setup, switch to Estuary and follow the migration instructions in the signde repository README before activating this skin.[CR][CR]
             [I][COLOR FFFF9800]v75.3.7.5-omega[/COLOR][/I][CR]- Updated to upstream v3.7.5.[CR]- Replaced the separate Boxes and two-row settings with AF3’s built-in Infoline editor under Skin Settings → Details.[CR]- Moved the media icon settings to Skin Settings → Details → Information. “Use signde media icons” now applies to the library footer, playback Infoline and preview when using the Flag style.[CR][CR]
             [I][COLOR FFFF9800]v75.3.7.0-omega[/COLOR][/I][CR]- Updated to upstream v3.7.0.[CR]- Restored optional scrolling for long plots. To turn it on, enable both “Use scrolling plot textboxes” and “Scroll textboxes” under Skin Settings → Interface → Text.[CR][CR]
             [I][COLOR FFFF9800]v74.3.6.2-omega[/COLOR][/I][CR]- Updated to upstream v3.6.2.[CR]- Added a monochrome option for media flags.[CR][CR]
@@ -913,8 +923,8 @@ v1.0.0030 (11.12.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>20888343</size>
-            <path>skin.arctic.fuse.3/skin.arctic.fuse.3-75.3.7.5.zip</path>
+            <size>20988353</size>
+            <path>skin.arctic.fuse.3.signde/skin.arctic.fuse.3.signde-76.3.8.2.zip</path>
         </extension>
     </addon>
     <addon id="skin.arctic.horizon.2" name="Arctic Horizon 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="65.0.8.30">

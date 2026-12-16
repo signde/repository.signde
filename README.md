@@ -17,7 +17,38 @@ See the [Kodi forum thread](https://forum.kodi.tv/showthread.php?tid=388348) for
     - ZIP Install: https://signde.github.io/repository.signde/repository.signde-1.3.zip
 4. Install the skin from repo: signde repository > Look and Feel > Skins
 
+## Moving to the new Arctic Fuse 3 ID
+
+The signde editions for Omega and Piers now use `skin.arctic.fuse.3.signde`. Kodi treats this as a separate skin, so existing installations need a one-time manual install. The original Arctic Fuse 3 can stay installed alongside it.
+
+1. Keep your old Arctic Fuse 3 data and switch to **Estuary**. If you uninstalled the old skin and deleted its data, restore a backup first.
+2. In **Install from repository → signde repository → Look and feel → Skin**, install **Arctic Fuse 3 (avdvplus/p3i)** on Omega or **Arctic Fuse 3 (signde)** on Piers. Choose **No** when Kodi asks to switch skins.
+3. Leave Kodi running in Estuary. Connect to your CoreELEC device over SSH and run the command below.
+
+   ```sh
+   kodi-send -a 'RunScript(special://home/addons/skin.arctic.fuse.3.signde/migrate.py)'
+   ```
+
+4. Confirm the copy on your TV. When Kodi reports that the copy is complete, go to **Settings → Interface → Skin** and select the skin you installed in step 2. Wait for the menus to rebuild and check your widgets.
+
+Both skins include the script. It copies the current Kodi profile's skin settings, menus, widgets, AF3 users and view preferences. It leaves the old files untouched and backs up any signde files it replaces. Run it once in each Kodi profile you want to migrate.
+
 ## Changes
+
+- December 16th 2026
+    - Arctic Fuse 3 v76.3.8.2-omega and v74.3.8.2-piers
+        - Updated to upstream v3.8.2.
+        - Moved **Use signde media icons** and **Monochrome icons** to **Skin Settings → Details → Infoline**.
+        - Changed the add-on ID to `skin.arctic.fuse.3.signde` so the fork can receive updates independently of jurialmunkey’s original skin.
+        - Removed the old ID from both feeds. [Follow the migration steps](#moving-to-the-new-arctic-fuse-3-id) to keep your setup.
+    - Skin Variables v2.3.23
+        - Added support for AF3’s new home menu layout.
+    - Arctic Splash v1.2.0
+        - Reduced graphics memory use on the startup screen.
+    - TMDb Helper v6.22.9
+        - Retries missing provider ratings and cycles through extra fanart without repeats.
+    - jurialmunkey common v0.2.40
+        - Updated to the version required by TMDb Helper.
 
 - December 12th 2026
     - Arctic Zephyr Reloaded v68.3.0.3
