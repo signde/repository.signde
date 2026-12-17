@@ -778,7 +778,7 @@ v1.0.0030 (11.12.2026)
             <path>skin.aeon.nox.silvo.signde/skin.aeon.nox.silvo.signde-70.10.0.4.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.fuse.2" name="Arctic Fuse 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362" version="110.2.12.12">
+    <addon id="skin.arctic.fuse.2" name="Arctic Fuse 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362" version="111.2.12.12">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
             <import addon="script.skinvariables" version="2.1.28" />
@@ -808,6 +808,7 @@ v1.0.0030 (11.12.2026)
             <forum />
             <source />
             <news>
+            [I][COLOR FFFF9800]v111.2.12.12[/COLOR][/I][CR]- Added options under Skin Settings → Details → Versions to show the highlighted version’s file name and folder in Choose version and Versions Manager. Long names and paths scroll.[CR]- Added an option to show the full file path when you highlight Refresh in movie information.[CR][CR]
             [I][COLOR FFFF9800]v110.2.12.12[/COLOR][/I][CR]- Added a monochrome option for media flags.[CR][CR]
             [I][COLOR FFFF9800]v109.2.12.12[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
             [I][COLOR FFFF9800]v108.2.12.12[/COLOR][/I][CR]- Moved colored media icons to the shared signde Media Flags addon.[CR][CR]
@@ -824,11 +825,11 @@ v1.0.0030 (11.12.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>70307266</size>
-            <path>skin.arctic.fuse.2/skin.arctic.fuse.2-110.2.12.12.zip</path>
+            <size>70307817</size>
+            <path>skin.arctic.fuse.2/skin.arctic.fuse.2-111.2.12.12.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.fuse.3.signde" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="76.3.8.2">
+    <addon id="skin.arctic.fuse.3.signde" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="77.3.8.2">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
             <import addon="script.skinvariables" version="2.3.23" />
@@ -869,6 +870,7 @@ v1.0.0030 (11.12.2026)
             <forum>https://forum.kodi.tv/showthread.php?tid=388348</forum>
             <source>https://github.com/signde/skin.arctic.fuse.3/tree/omega</source>
             <news>
+            [I][COLOR FFFF9800]v77.3.8.2-omega[/COLOR][/I][CR]- Long file names and paths now scroll in Choose version and Versions Manager.[CR]- Added an option to show the full file path when you highlight Refresh on the movie information screen or in its Options menu. Find these settings under Settings → Customisation → avdvplus/p3i → Versions.[CR][CR]
             [I][COLOR FFFF9800]v76.3.8.2-omega[/COLOR][/I][CR]- Updated to upstream v3.8.2.[CR]- Find Use signde media icons under Skin Settings → Details → Infoline.[CR]- The signde fork now installs separately from the original Arctic Fuse 3. To keep your setup, switch to Estuary and follow the migration instructions in the signde repository README before activating this skin.[CR][CR]
             [I][COLOR FFFF9800]v75.3.7.5-omega[/COLOR][/I][CR]- Updated to upstream v3.7.5.[CR]- Replaced the separate Boxes and two-row settings with AF3’s built-in Infoline editor under Skin Settings → Details.[CR]- Moved the media icon settings to Skin Settings → Details → Information. “Use signde media icons” now applies to the library footer, playback Infoline and preview when using the Flag style.[CR][CR]
             [I][COLOR FFFF9800]v75.3.7.0-omega[/COLOR][/I][CR]- Updated to upstream v3.7.0.[CR]- Restored optional scrolling for long plots. To turn it on, enable both “Use scrolling plot textboxes” and “Scroll textboxes” under Skin Settings → Interface → Text.[CR][CR]
@@ -923,8 +925,8 @@ v1.0.0030 (11.12.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>20988353</size>
-            <path>skin.arctic.fuse.3.signde/skin.arctic.fuse.3.signde-76.3.8.2.zip</path>
+            <size>20989143</size>
+            <path>skin.arctic.fuse.3.signde/skin.arctic.fuse.3.signde-77.3.8.2.zip</path>
         </extension>
     </addon>
     <addon id="skin.arctic.horizon.2" name="Arctic Horizon 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="65.0.8.30">

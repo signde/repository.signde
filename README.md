@@ -36,6 +36,10 @@ Both skins include the script. It copies the current Kodi profile's skin setting
 ## Changes
 
 - December 16th 2026
+    - Arctic Fuse 2 v111.2.12.12 and Arctic Fuse 3 v77.3.8.2-omega
+        - **Choose version** and **Versions Manager** can show the highlighted version’s file name with its folder on a separate line. Long names and paths scroll.
+        - Added an option to show the full file path when you highlight **Refresh** in movie information. This also works in AF3’s **Options** menu.
+        - In AF2, go to **Skin Settings → Details → Versions**. In AF3, go to **Settings → Customisation → avdvplus/p3i → Versions**.
     - Arctic Fuse 3 v76.3.8.2-omega and v74.3.8.2-piers
         - Updated to upstream v3.8.2.
         - Moved **Use signde media icons** and **Monochrome icons** to **Skin Settings → Details → Infoline**.
