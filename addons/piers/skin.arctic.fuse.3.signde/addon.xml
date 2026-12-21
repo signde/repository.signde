@@ -1,4 +1,4 @@
-<addon id="skin.arctic.fuse.3.signde" name="Arctic Fuse 3 (signde)" provider-name="jurialmunkey, signde" version="74.3.8.2">
+<addon id="skin.arctic.fuse.3.signde" name="Arctic Fuse 3 (signde)" provider-name="jurialmunkey, signde" version="75.3.8.6">
     <requires>
         <import addon="xbmc.gui" version="5.18.0" />
 
@@ -39,6 +39,7 @@
         <forum>https://forum.kodi.tv/showthread.php?tid=388348</forum>
         <source>https://github.com/signde/skin.arctic.fuse.3/tree/piers</source>
         <news>
+            [I][COLOR FFFF9800]v75.3.8.6-piers[/COLOR][/I][CR]- Updated to upstream v3.8.6.[CR]- Untagged ISO files now use video resolution to identify UHD Blu-ray, Blu-ray or DVD. The source icon stays hidden when the resolution is inconclusive.[CR][CR]
             [I][COLOR FFFF9800]v74.3.8.2-piers[/COLOR][/I][CR]- Updated to upstream v3.8.2.[CR]- Find Use signde media icons under Skin Settings → Details → Infoline.[CR]- The signde fork now installs separately from the original Arctic Fuse 3. To keep your setup, switch to Estuary and follow the migration instructions in the signde repository README before activating this skin.[CR][CR]
             [I][COLOR FFFF9800]v73.3.7.5-piers[/COLOR][/I][CR]- Updated to upstream v3.7.5.[CR]- Moved the media icon settings to Skin Settings → Details → Information. “Use signde media icons” now applies to the library footer, playback Infoline and preview when using the Flag style.[CR][CR]
             [I][COLOR FFFF9800]v73.3.7.0-piers[/COLOR][/I][CR]- Updated to upstream v3.7.0.[CR][CR]

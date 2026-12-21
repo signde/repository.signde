@@ -35,6 +35,15 @@ Both skins include the script. It copies the current Kodi profile's skin setting
 
 ## Changes
 
+- December 21st 2026
+    - Arctic Fuse 3 v78.3.8.6-omega and v75.3.8.6-piers
+        - Updated to upstream v3.8.6, including new Tall and Cover views, more widget layouts and redesigned playback controls.
+        - Fixed the DVD icon on untagged ISO files. AF3 now shows UHD Blu-ray for 4K, Blu-ray for 1080p and DVD for 480p or 576p. Other resolutions leave the source icon blank.
+    - Arctic Fuse 2 v112.2.12.12, Bingie v41.2.0.2 and Aeon Nox SiLVO v71.10.0.4
+        - Fixed incorrect disc icons for untagged ISO files. All three skins show DVD for 480p or 576p and Blu-ray for 1080p. For 4K, AF2 shows UHD Blu-ray. Bingie and SiLVO show Blu-ray alongside the separate 4K flag.
+        - Explicit source tags still take priority. When the resolution is missing or inconclusive, the skins skip the disc icon.
+    - Arctic Zephyr Martian v12.3.20.13
+        - Updated to upstream Martian v3.20.13. Fixed the TV show and season headings when browsing episodes and corrected library header icons.
 - December 17th 2026
     - Arctic Fuse 2 v111.2.12.12 and Arctic Fuse 3 v77.3.8.2-omega
         - **Choose version** and **Versions Manager** can show the highlighted version’s file name with its folder on a separate line. Long names and paths scroll.

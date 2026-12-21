@@ -657,7 +657,7 @@ v1.0.0030 (11.12.2026)
             <path>script.wikipedia/script.wikipedia-0.2.0.zip</path>
         </extension>
     </addon>
-    <addon id="skin.aeon.nox.silvo.signde" version="70.10.0.4" name="Aeon Nox: SiLVO (avdvplus/p3i)" provider-name="SiLVO, jamal2362, signde">
+    <addon id="skin.aeon.nox.silvo.signde" version="71.10.0.4" name="Aeon Nox: SiLVO (avdvplus/p3i)" provider-name="SiLVO, jamal2362, signde">
         <requires>
             <import addon="resource.images.mediaflags.signde" version="1.0.1" />
             <import addon="xbmc.gui" version="5.17.0" />
@@ -761,6 +761,7 @@ v1.0.0030 (11.12.2026)
                 <screenshot>resources/screenshots/screenshot-12.jpg</screenshot>
             </assets>
             <news>
+			[I][COLOR FFFF9800]v71.10.0.4[/COLOR][/I][CR]- Fixed the Blu-ray icon on DVD images. Untagged ISO files now show a DVD icon for 480p or 576p and a Blu-ray icon for 4K or 1080p.[CR][CR]
 			[I][COLOR FFFF9800]v70.10.0.4[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
 			[I][COLOR FFFF9800]v69.10.0.4[/COLOR][/I][CR]- Assigned the independent skin.aeon.nox.silvo.signde add-on ID to prevent conflicts with upstream releases[CR]- Delegated Player Process Info and playback codec badges to signde PPI[CR]- Added Profile 7 MEL/FEL media flags[CR]- Fixed background video display on the Home screen
 
@@ -774,11 +775,11 @@ v1.0.0030 (11.12.2026)
 
 			[I][COLOR FFFF9800]v61.10.0.4[/COLOR][/I][CR]- Minor PPI fixes
 		</news>
-            <size>85458441</size>
-            <path>skin.aeon.nox.silvo.signde/skin.aeon.nox.silvo.signde-70.10.0.4.zip</path>
+            <size>85458759</size>
+            <path>skin.aeon.nox.silvo.signde/skin.aeon.nox.silvo.signde-71.10.0.4.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.fuse.2" name="Arctic Fuse 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362" version="111.2.12.12">
+    <addon id="skin.arctic.fuse.2" name="Arctic Fuse 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362" version="112.2.12.12">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
             <import addon="script.skinvariables" version="2.1.28" />
@@ -808,6 +809,7 @@ v1.0.0030 (11.12.2026)
             <forum />
             <source />
             <news>
+            [I][COLOR FFFF9800]v112.2.12.12[/COLOR][/I][CR]- Fixed the DVD icon on untagged ISO files. AF2 now shows UHD Blu-ray for 4K, Blu-ray for 1080p and DVD for 480p or 576p. Other resolutions leave the source icon blank.[CR][CR]
             [I][COLOR FFFF9800]v111.2.12.12[/COLOR][/I][CR]- Added options under Skin Settings → Details → Versions to show the highlighted version’s file name and folder in Choose version and Versions Manager. Long names and paths scroll.[CR]- Added an option to show the full file path when you highlight Refresh in movie information.[CR][CR]
             [I][COLOR FFFF9800]v110.2.12.12[/COLOR][/I][CR]- Added a monochrome option for media flags.[CR][CR]
             [I][COLOR FFFF9800]v109.2.12.12[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
@@ -825,11 +827,11 @@ v1.0.0030 (11.12.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>70307817</size>
-            <path>skin.arctic.fuse.2/skin.arctic.fuse.2-111.2.12.12.zip</path>
+            <size>70308081</size>
+            <path>skin.arctic.fuse.2/skin.arctic.fuse.2-112.2.12.12.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.fuse.3.signde" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="77.3.8.2">
+    <addon id="skin.arctic.fuse.3.signde" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="78.3.8.6">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
             <import addon="script.skinvariables" version="2.3.23" />
@@ -870,6 +872,7 @@ v1.0.0030 (11.12.2026)
             <forum>https://forum.kodi.tv/showthread.php?tid=388348</forum>
             <source>https://github.com/signde/skin.arctic.fuse.3/tree/omega</source>
             <news>
+            [I][COLOR FFFF9800]v78.3.8.6-omega[/COLOR][/I][CR]- Updated to upstream v3.8.6.[CR]- Untagged ISO files now use video resolution to identify UHD Blu-ray, Blu-ray or DVD. The source icon stays hidden when the resolution is inconclusive.[CR][CR]
             [I][COLOR FFFF9800]v77.3.8.2-omega[/COLOR][/I][CR]- Long file names and paths now scroll in Choose version and Versions Manager.[CR]- Added an option to show the full file path when you highlight Refresh on the movie information screen or in its Options menu. Find these settings under Settings → Customisation → avdvplus/p3i → Versions.[CR][CR]
             [I][COLOR FFFF9800]v76.3.8.2-omega[/COLOR][/I][CR]- Updated to upstream v3.8.2.[CR]- Find Use signde media icons under Skin Settings → Details → Infoline.[CR]- The signde fork now installs separately from the original Arctic Fuse 3. To keep your setup, switch to Estuary and follow the migration instructions in the signde repository README before activating this skin.[CR][CR]
             [I][COLOR FFFF9800]v75.3.7.5-omega[/COLOR][/I][CR]- Updated to upstream v3.7.5.[CR]- Replaced the separate Boxes and two-row settings with AF3’s built-in Infoline editor under Skin Settings → Details.[CR]- Moved the media icon settings to Skin Settings → Details → Information. “Use signde media icons” now applies to the library footer, playback Infoline and preview when using the Flag style.[CR][CR]
@@ -925,8 +928,8 @@ v1.0.0030 (11.12.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>20989143</size>
-            <path>skin.arctic.fuse.3.signde/skin.arctic.fuse.3.signde-77.3.8.2.zip</path>
+            <size>21077663</size>
+            <path>skin.arctic.fuse.3.signde/skin.arctic.fuse.3.signde-78.3.8.6.zip</path>
         </extension>
     </addon>
     <addon id="skin.arctic.horizon.2" name="Arctic Horizon 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="65.0.8.30">
@@ -1046,7 +1049,7 @@ v1.0.0030 (11.12.2026)
             <path>skin.arctic.zephyr.2.resurrection.mod/skin.arctic.zephyr.2.resurrection.mod-70.1.0.58.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.zephyr.martian.signde" version="12.3.20.12" name="Arctic: Zephyr - Martian (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, martian89, jamal2362, signde">
+    <addon id="skin.arctic.zephyr.martian.signde" version="12.3.20.13" name="Arctic: Zephyr - Martian (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, martian89, jamal2362, signde">
         <requires>
             <import addon="resource.images.mediaflags.signde" version="1.0.1" />
             <import addon="xbmc.gui" version="5.17.0" />
@@ -1080,6 +1083,10 @@ v1.0.0030 (11.12.2026)
                 <screenshot>resources/screenshot-10.jpg</screenshot>
             </assets>
             <news>
+[B]12.3.20.13[/B]
+- Updated to upstream Martian v3.20.13.
+- Fixed the TV show and season headings when browsing episodes and corrected library header icons.
+
 [B]12.3.20.12[/B]
 - Show picture border detection progress when playback starts on p3i T5.
 - Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks.
@@ -1430,8 +1437,8 @@ v1.0.0030 (11.12.2026)
             <description lang="en_US">Arctic: Zephyr - Martian is based on the original Arctic: Zephyr skin, created by jurialmunkey and it's extension by beatmasterRS. Arctic focuses on being simple, clean and minimalistic with a light spin.</description>
             <description lang="fr">Arctic: Zephyr - Martian est basé sur le skin original Arctic: Zephyr, créé par jurialmunkey et son extension par beatmasterRS. Arctic se focalise sur le fait d'être simple, claire et minimaliste.</description>
             <description lang="zh_CN">Arctic: Zephyr - Martian 是基于 jurialmunkey 所创 Arctic 皮肤的第三个版本，以及 beatmasterRS 对该皮肤的扩展版本。Arctic 系列皮肤主打简洁、干净且简约的风格，并略带独特设计巧思。</description>
-            <size>51318289</size>
-            <path>skin.arctic.zephyr.martian.signde/skin.arctic.zephyr.martian.signde-12.3.20.12.zip</path>
+            <size>51318318</size>
+            <path>skin.arctic.zephyr.martian.signde/skin.arctic.zephyr.martian.signde-12.3.20.13.zip</path>
         </extension>
     </addon>
     <addon id="skin.arctic.zephyr.mod" version="68.3.0.3" name="Arctic: Zephyr - Reloaded (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, jamal2362">
@@ -1502,7 +1509,7 @@ v1.0.0030 (11.12.2026)
             <path>skin.arctic.zephyr.mod/skin.arctic.zephyr.mod-68.3.0.3.zip</path>
         </extension>
     </addon>
-    <addon id="skin.bingie" version="40.2.0.2" name="Bingie (avdvplus/p3i)" provider-name="matke, signde">
+    <addon id="skin.bingie" version="41.2.0.2" name="Bingie (avdvplus/p3i)" provider-name="matke, signde">
         <requires>
             <import addon="resource.images.mediaflags.signde" version="1.0.1" />
             <import version="5.17.0" addon="xbmc.gui" />
@@ -1534,6 +1541,7 @@ v1.0.0030 (11.12.2026)
             <forum />
             <source />
             <news>
+			[I][COLOR FFFF9800]v41.2.0.2[/COLOR][/I][CR]- Fixed the DVD icon on untagged ISO files. The source icon now shows Blu-ray for 4K or 1080p and DVD for 480p or 576p.[CR][CR]
 			[I][COLOR FFFF9800]v40.2.0.2[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
 			[I][COLOR FFFF9800]v39.2.0.2[/COLOR][/I][CR]- Delegated Player Process Info and playback codec badges to signde PPI[CR]- Added Profile 7 MEL/FEL media flags[CR][CR]
 			[I][COLOR FFFF9800]v37.2.0.2[/COLOR][/I][CR]- Added back missing VS10 and PPI assets[CR][CR]
@@ -1545,8 +1553,8 @@ v1.0.0030 (11.12.2026)
                 <icon>resources/icon.png</icon>
                 <fanart>resources/fanart.jpg</fanart>
             </assets>
-            <size>27021881</size>
-            <path>skin.bingie/skin.bingie-40.2.0.2.zip</path>
+            <size>27022319</size>
+            <path>skin.bingie/skin.bingie-41.2.0.2.zip</path>
         </extension>
     </addon>
     <addon id="skin.confluence.signde" version="67.5.1.3" name="Confluence (avdvplus/p3i)" provider-name="Jezz_X, Team Kodi, jamal2362">
