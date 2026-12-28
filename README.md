@@ -35,6 +35,17 @@ Both skins include the script. It copies the current Kodi profile's skin setting
 
 ## Changes
 
+- December 28th 2026
+    - Arctic Fuse 3 v79.3.8.8-omega
+        - Updated to upstream v3.8.8. Select a row in the OSD information list to open its details. Press Left or Right to switch sections and Back to return to the list.
+        - The Player Process Info shortcut still opens signde PPI. The dedicated OSD button opens the PPI/VS10 menu.
+        - The new panels use CoreELEC’s live bitrates when Kodi leaves them blank and show Passthrough in place of repeated RAW channel labels.
+    - Arctic Zephyr Reloaded v69.3.0.3
+        - Fixed the question marks shown for combined ratings such as `US:R / US:Rated R`. Ratings such as `RatedG`, `RatedPG` and `RatedNR` still show the correct icons.
+    - Skin Variables v2.3.25
+        - Added support for AF3’s new video controls, including zoom and view mode.
+    - TMDb Helper v6.22.9 and jurialmunkey common v0.2.41
+        - Upstream tag `v6.22.9c` keeps the TMDb Helper version at 6.22.9 and requires the updated common module, which removes authentication details from request logs.
 - December 21st 2026
     - Arctic Fuse 3 v78.3.8.6-omega and v75.3.8.6-piers
         - Updated to upstream v3.8.6, including new Tall and Cover views, more widget layouts and redesigned playback controls.

@@ -1,8 +1,8 @@
-<addon id="skin.arctic.fuse.3.signde" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="78.3.8.6">
+<addon id="skin.arctic.fuse.3.signde" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="79.3.8.8">
     <requires>
         <import addon="xbmc.gui" version="5.17.0" />
 
-        <import addon="script.skinvariables" version="2.3.23" />
+        <import addon="script.skinvariables" version="2.3.25" />
         <import addon="script.texturemaker" version="0.2.9" />
         <import addon="plugin.video.themoviedb.helper" version="6.22.2" />
         <import addon="resource.images.weathericons.white" version="0.0.1" />
@@ -40,6 +40,7 @@
         <forum>https://forum.kodi.tv/showthread.php?tid=388348</forum>
         <source>https://github.com/signde/skin.arctic.fuse.3/tree/omega</source>
         <news>
+            [I][COLOR FFFF9800]v79.3.8.8-omega[/COLOR][/I][CR]- Updated to Arctic Fuse 3 v3.8.8. Select a row in the OSD information list to open the new detailed view. Use Left and Right to switch sections.[CR]- The Player Process Info shortcut still opens signde PPI. The dedicated OSD button opens the PPI/VS10 menu.[CR][CR]
             [I][COLOR FFFF9800]v78.3.8.6-omega[/COLOR][/I][CR]- Updated to upstream v3.8.6.[CR]- Untagged ISO files now use video resolution to identify UHD Blu-ray, Blu-ray or DVD. The source icon stays hidden when the resolution is inconclusive.[CR][CR]
             [I][COLOR FFFF9800]v77.3.8.2-omega[/COLOR][/I][CR]- Long file names and paths now scroll in Choose version and Versions Manager.[CR]- Added an option to show the full file path when you highlight Refresh on the movie information screen or in its Options menu. Find these settings under Settings → Customisation → avdvplus/p3i → Versions.[CR][CR]
             [I][COLOR FFFF9800]v76.3.8.2-omega[/COLOR][/I][CR]- Updated to upstream v3.8.2.[CR]- Find Use signde media icons under Skin Settings → Details → Infoline.[CR]- The signde fork now installs separately from the original Arctic Fuse 3. To keep your setup, switch to Estuary and follow the migration instructions in the signde repository README before activating this skin.[CR][CR]

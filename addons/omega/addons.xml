@@ -33,7 +33,7 @@
             <import addon="script.module.requests" version="2.9.1" />
             <import addon="script.module.pil" version="1.1.7" />
             <import addon="script.module.addon.signals" version="0.0.6" />
-            <import addon="script.module.jurialmunkey" version="0.2.40" />
+            <import addon="script.module.jurialmunkey" version="0.2.41" />
             <import addon="script.module.infotagger" version="0.1.0" />
             <import addon="script.module.qrcode" version="6.1.0" />
         </requires>
@@ -375,7 +375,7 @@ v1.0.0030 (11.12.2026)
             <path>script.module.infotagger/script.module.infotagger-0.1.0.zip</path>
         </extension>
     </addon>
-    <addon id="script.module.jurialmunkey" name="jurialmunkey common" provider-name="jurialmunkey" version="0.2.40">
+    <addon id="script.module.jurialmunkey" name="jurialmunkey common" provider-name="jurialmunkey" version="0.2.41">
         <requires>
             <import addon="xbmc.python" version="3.0.1" />
             <import addon="script.module.requests" version="2.9.1" />
@@ -386,15 +386,16 @@ v1.0.0030 (11.12.2026)
             <summary lang="en_GB">Common code for jurialmunkey add-ons</summary>
             <description lang="en_GB">Common code required by TMDbHelper and other related jurialmunkey add-ons</description>
             <license>GPL-3.0-or-later</license>
-            <news>- Give each thread its own SimpleCache connection and close it explicitly
+            <news>- Redact bearer tokens and authentication tokens from request error logs
+- Give each thread its own SimpleCache connection and close it explicitly
 - Isolate cache state and repair empty databases
 - Fix parameter parsing when values contain more than one '='</news>
             <website>https://github.com/jurialmunkey/script.module.jurialmunkey</website>
             <assets>
                 <icon>icon.png</icon>
             </assets>
-            <size>68860</size>
-            <path>script.module.jurialmunkey/script.module.jurialmunkey-0.2.40.zip</path>
+            <size>69187</size>
+            <path>script.module.jurialmunkey/script.module.jurialmunkey-0.2.41.zip</path>
         </extension>
     </addon>
     <addon id="script.module.tmdbhelper.sync.gemini" version="1.0.3" name="TMDbHelper - Gemini" provider-name="jurialmunkey">
@@ -572,7 +573,7 @@ v1.0.0030 (11.12.2026)
             <path>script.skinhelper/script.skinhelper-0.0.4.zip</path>
         </extension>
     </addon>
-    <addon id="script.skinvariables" version="2.3.23" name="Skin Variables" provider-name="jurialmunkey">
+    <addon id="script.skinvariables" version="2.3.25" name="Skin Variables" provider-name="jurialmunkey">
         <requires>
             <import addon="xbmc.python" version="3.0.0" />
             <import addon="script.module.jurialmunkey" version="0.2.39" />
@@ -609,8 +610,8 @@ v1.0.0030 (11.12.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>390871</size>
-            <path>script.skinvariables/script.skinvariables-2.3.23.zip</path>
+            <size>393728</size>
+            <path>script.skinvariables/script.skinvariables-2.3.25.zip</path>
         </extension>
     </addon>
     <addon id="script.texturemaker" version="0.2.11" name="Texture Maker" provider-name="jurialmunkey">
@@ -831,10 +832,10 @@ v1.0.0030 (11.12.2026)
             <path>skin.arctic.fuse.2/skin.arctic.fuse.2-112.2.12.12.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.fuse.3.signde" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="78.3.8.6">
+    <addon id="skin.arctic.fuse.3.signde" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="79.3.8.8">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
-            <import addon="script.skinvariables" version="2.3.23" />
+            <import addon="script.skinvariables" version="2.3.25" />
             <import addon="script.texturemaker" version="0.2.9" />
             <import addon="plugin.video.themoviedb.helper" version="6.22.2" />
             <import addon="resource.images.weathericons.white" version="0.0.1" />
@@ -872,6 +873,7 @@ v1.0.0030 (11.12.2026)
             <forum>https://forum.kodi.tv/showthread.php?tid=388348</forum>
             <source>https://github.com/signde/skin.arctic.fuse.3/tree/omega</source>
             <news>
+            [I][COLOR FFFF9800]v79.3.8.8-omega[/COLOR][/I][CR]- Updated to Arctic Fuse 3 v3.8.8. Select a row in the OSD information list to open the new detailed view. Use Left and Right to switch sections.[CR]- The Player Process Info shortcut still opens signde PPI. The dedicated OSD button opens the PPI/VS10 menu.[CR][CR]
             [I][COLOR FFFF9800]v78.3.8.6-omega[/COLOR][/I][CR]- Updated to upstream v3.8.6.[CR]- Untagged ISO files now use video resolution to identify UHD Blu-ray, Blu-ray or DVD. The source icon stays hidden when the resolution is inconclusive.[CR][CR]
             [I][COLOR FFFF9800]v77.3.8.2-omega[/COLOR][/I][CR]- Long file names and paths now scroll in Choose version and Versions Manager.[CR]- Added an option to show the full file path when you highlight Refresh on the movie information screen or in its Options menu. Find these settings under Settings → Customisation → avdvplus/p3i → Versions.[CR][CR]
             [I][COLOR FFFF9800]v76.3.8.2-omega[/COLOR][/I][CR]- Updated to upstream v3.8.2.[CR]- Find Use signde media icons under Skin Settings → Details → Infoline.[CR]- The signde fork now installs separately from the original Arctic Fuse 3. To keep your setup, switch to Estuary and follow the migration instructions in the signde repository README before activating this skin.[CR][CR]
@@ -928,8 +930,8 @@ v1.0.0030 (11.12.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>21077663</size>
-            <path>skin.arctic.fuse.3.signde/skin.arctic.fuse.3.signde-78.3.8.6.zip</path>
+            <size>21126727</size>
+            <path>skin.arctic.fuse.3.signde/skin.arctic.fuse.3.signde-79.3.8.8.zip</path>
         </extension>
     </addon>
     <addon id="skin.arctic.horizon.2" name="Arctic Horizon 2 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="65.0.8.30">
@@ -1441,7 +1443,7 @@ v1.0.0030 (11.12.2026)
             <path>skin.arctic.zephyr.martian.signde/skin.arctic.zephyr.martian.signde-12.3.20.13.zip</path>
         </extension>
     </addon>
-    <addon id="skin.arctic.zephyr.mod" version="68.3.0.3" name="Arctic: Zephyr - Reloaded (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, jamal2362">
+    <addon id="skin.arctic.zephyr.mod" version="69.3.0.3" name="Arctic: Zephyr - Reloaded (avdvplus/p3i)" provider-name="jurialmunkey, beatmasterrs, jamal2362">
         <requires>
             <import addon="xbmc.gui" version="5.17.0" />
             <import addon="script.skinshortcuts" version="0.4.0" />
@@ -1477,6 +1479,7 @@ v1.0.0030 (11.12.2026)
                 <screenshot>resources/screenshot-10.jpg</screenshot>
             </assets>
             <news>
+            [I][COLOR FFFF9800]v69.3.0.3[/COLOR][/I][CR]- Fixed missing US rating icons for combined ratings such as “US:R / US:Rated R”. Ratings such as “RatedG”, “RatedPG” and “RatedNR” still show the correct icons.[CR][CR]
             [I][COLOR FFFF9800]v68.3.0.3[/COLOR][/I][CR]- Fixed incorrect US movie rating icons when the rating is stored without a space after “Rated”.[CR][CR]
             [I][COLOR FFFF9800]v67.3.0.3[/COLOR][/I][CR]- Show picture border detection progress when playback starts on p3i T5.[CR]- Recognize DTS:X on DTS-HD HRA tracks and Auro-3D on DTS-HD MA tracks. Fixed missing DTS 96/24 media flags.[CR][CR]
             [I][COLOR FFFF9800]v66.3.0.3[/COLOR][/I][CR]- Added signde media icons when colored icons are enabled.[CR][CR]
@@ -1505,8 +1508,8 @@ v1.0.0030 (11.12.2026)
             <description lang="en_AU">Arctic: Zephyr - Reloaded is based on original Arctic: Zephyr skin, created by jurialmunkey. Arctic focuses on being simple, clean and minimalistic with a light spin.</description>
             <description lang="en_US">Arctic: Zephyr - Reloaded is based on original Arctic: Zephyr skin, created by jurialmunkey. Arctic focuses on being simple, clean and minimalistic with a light spin.</description>
             <description lang="fr">Arctic: Zephyr - Reloaded est basé sur le skin original Arctic: Zephyr, créé par jurialmunkey. Arctic se focalise sur le fait d'être simple, claire et minimaliste.</description>
-            <size>61155325</size>
-            <path>skin.arctic.zephyr.mod/skin.arctic.zephyr.mod-68.3.0.3.zip</path>
+            <size>61155578</size>
+            <path>skin.arctic.zephyr.mod/skin.arctic.zephyr.mod-69.3.0.3.zip</path>
         </extension>
     </addon>
     <addon id="skin.bingie" version="41.2.0.2" name="Bingie (avdvplus/p3i)" provider-name="matke, signde">

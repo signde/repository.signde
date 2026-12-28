@@ -6,7 +6,7 @@
             <import addon="script.module.requests" version="2.9.1" />
             <import addon="script.module.pil" version="1.1.7" />
             <import addon="script.module.addon.signals" version="0.0.6" />
-            <import addon="script.module.jurialmunkey" version="0.2.40" />
+            <import addon="script.module.jurialmunkey" version="0.2.41" />
             <import addon="script.module.infotagger" version="0.1.0" />
             <import addon="script.module.qrcode" version="6.1.0" />
         </requires>
@@ -214,7 +214,7 @@ v1.0.0030 (11.12.2026)
             <path>script.module.infotagger/script.module.infotagger-0.1.0.zip</path>
         </extension>
     </addon>
-    <addon id="script.module.jurialmunkey" name="jurialmunkey common" provider-name="jurialmunkey" version="0.2.40">
+    <addon id="script.module.jurialmunkey" name="jurialmunkey common" provider-name="jurialmunkey" version="0.2.41">
         <requires>
             <import addon="xbmc.python" version="3.0.1" />
             <import addon="script.module.requests" version="2.9.1" />
@@ -225,15 +225,16 @@ v1.0.0030 (11.12.2026)
             <summary lang="en_GB">Common code for jurialmunkey add-ons</summary>
             <description lang="en_GB">Common code required by TMDbHelper and other related jurialmunkey add-ons</description>
             <license>GPL-3.0-or-later</license>
-            <news>- Give each thread its own SimpleCache connection and close it explicitly
+            <news>- Redact bearer tokens and authentication tokens from request error logs
+- Give each thread its own SimpleCache connection and close it explicitly
 - Isolate cache state and repair empty databases
 - Fix parameter parsing when values contain more than one '='</news>
             <website>https://github.com/jurialmunkey/script.module.jurialmunkey</website>
             <assets>
                 <icon>icon.png</icon>
             </assets>
-            <size>68860</size>
-            <path>script.module.jurialmunkey/script.module.jurialmunkey-0.2.40.zip</path>
+            <size>69187</size>
+            <path>script.module.jurialmunkey/script.module.jurialmunkey-0.2.41.zip</path>
         </extension>
     </addon>
     <addon id="script.module.tmdbhelper.sync.gemini" version="1.0.3" name="TMDbHelper - Gemini" provider-name="jurialmunkey">
@@ -341,7 +342,7 @@ v1.0.0030 (11.12.2026)
             <path>script.module.tmdbhelper.sync.tvdb/script.module.tmdbhelper.sync.tvdb-1.0.3.zip</path>
         </extension>
     </addon>
-    <addon id="script.skinvariables" version="2.3.23" name="Skin Variables" provider-name="jurialmunkey">
+    <addon id="script.skinvariables" version="2.3.25" name="Skin Variables" provider-name="jurialmunkey">
         <requires>
             <import addon="xbmc.python" version="3.0.0" />
             <import addon="script.module.jurialmunkey" version="0.2.39" />
@@ -378,8 +379,8 @@ v1.0.0030 (11.12.2026)
                 <icon>icon.png</icon>
                 <fanart>fanart.jpg</fanart>
             </assets>
-            <size>390871</size>
-            <path>script.skinvariables/script.skinvariables-2.3.23.zip</path>
+            <size>393728</size>
+            <path>script.skinvariables/script.skinvariables-2.3.25.zip</path>
         </extension>
     </addon>
     <addon id="script.texturemaker" version="0.2.11" name="Texture Maker" provider-name="jurialmunkey">
